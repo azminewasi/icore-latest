@@ -117,7 +117,7 @@ def build_db(total_pages: int = 20, delay: float = 0.5) -> list[dict]:
 
 def main():
     print("Building ICORE database...")
-    print(f"Source: CORE2023 via portal.core.edu.au\n")
+    print(f"Source: ICORE2026 via portal.core.edu.au\n")
 
     entries = build_db(total_pages=20, delay=0.5)
 
@@ -127,7 +127,7 @@ def main():
 
     output = {
         "_meta": {
-            "source":      "CORE2023 — portal.core.edu.au",
+            "source":      "ICORE2026 — portal.core.edu.au",
             "extra":       [e["acronym"] for e in EXTRA_VENUES],
             "total":       len(entries),
             "description": "ICORE conference rankings database for CS Conference PubStats",
