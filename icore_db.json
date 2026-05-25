@@ -1,0 +1,4025 @@
+{
+  "_meta": {
+    "source": "CORE2023 — portal.core.edu.au",
+    "extra": [
+      "COLM",
+      "LOG",
+      "FAccT"
+    ],
+    "total": 802,
+    "description": "ICORE conference rankings database for CS Conference PubStats",
+    "license": "Data from CORE (Computing Research and Education Association). See https://www.core.edu.au/conference-portal"
+  },
+  "venues": [
+    {
+      "acronym": "AAAI",
+      "title": "National Conference of the American Association for Artificial Intelligence",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ACL",
+      "title": "Association for Computational Linguistics",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ACMMM",
+      "title": "ACM Multimedia",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ASE",
+      "title": "Automated Software Engineering Conference",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ASPLOS",
+      "title": "Architectural Support for Programming Languages and Operating Systems",
+      "rank": "A*"
+    },
+    {
+      "acronym": "CAV",
+      "title": "Computer Aided Verification",
+      "rank": "A*"
+    },
+    {
+      "acronym": "CCS",
+      "title": "ACM Conference on Computer and Communications Security",
+      "rank": "A*"
+    },
+    {
+      "acronym": "CHI",
+      "title": "International Conference on Human Factors in Computing Systems",
+      "rank": "A*"
+    },
+    {
+      "acronym": "COLT",
+      "title": "Conference on Learning Theory",
+      "rank": "A*"
+    },
+    {
+      "acronym": "CRYPTO",
+      "title": "Advances in Cryptology",
+      "rank": "A*"
+    },
+    {
+      "acronym": "CVPR",
+      "title": "IEEE Conference on Computer Vision and Pattern Recognition",
+      "rank": "A*"
+    },
+    {
+      "acronym": "DAC",
+      "title": "Design Automation Conf",
+      "rank": "A*"
+    },
+    {
+      "acronym": "EC",
+      "title": "ACM Conference on Economics and Computation",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ECCV",
+      "title": "European Conference on Computer Vision",
+      "rank": "A*"
+    },
+    {
+      "acronym": "EMNLP",
+      "title": "Empirical Methods in Natural Language Processing",
+      "rank": "A*"
+    },
+    {
+      "acronym": "EuroCrypt",
+      "title": "International Conference on the Theory and Application of Cryptographic Techniques",
+      "rank": "A*"
+    },
+    {
+      "acronym": "FOCS",
+      "title": "IEEE Symposium on Foundations of Computer Science",
+      "rank": "A*"
+    },
+    {
+      "acronym": "FSE",
+      "title": "ACM International Conference on the Foundations of Software Engineering (was ESEC/FSE, changed 2024; duplicate previously listed as ESEC, removed from DB)",
+      "rank": "A*"
+    },
+    {
+      "acronym": "HPCA",
+      "title": "International Symposium on High Performance Computer Architecture",
+      "rank": "A*"
+    },
+    {
+      "acronym": "HRI",
+      "title": "ACM/IEEE International Conference on Human-Robot Interaction",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ICALP",
+      "title": "International Colloquium on Automata Languages and Programming",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ICAPS",
+      "title": "International Conference on Automated Planning and Scheduling",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ICCV",
+      "title": "IEEE International Conference on Computer Vision",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ICDE",
+      "title": "International Conference on Data Engineering",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ICDM",
+      "title": "IEEE International Conference on Data Mining",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ICLR",
+      "title": "International Conference on Learning Representations",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ICML",
+      "title": "International Conference on Machine Learning",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ICRA",
+      "title": "IEEE International Conference on Robotics and Automation",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ICSE",
+      "title": "International Conference on Software Engineering",
+      "rank": "A*"
+    },
+    {
+      "acronym": "IJCAI",
+      "title": "International Joint Conference on Artificial Intelligence",
+      "rank": "A*"
+    },
+    {
+      "acronym": "INFOCOM",
+      "title": "IEEE International Conference on Computer Communications",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ISCA",
+      "title": "ACM International Symposium on Computer Architecture",
+      "rank": "A*"
+    },
+    {
+      "acronym": "ISMAR",
+      "title": "IEEE/ACM International Symposium on Mixed and Augmented Reality",
+      "rank": "A*"
+    },
+    {
+      "acronym": "KDD",
+      "title": "ACM International Conference on Knowledge Discovery and Data Mining",
+      "rank": "A*"
+    },
+    {
+      "acronym": "KR",
+      "title": "International Conference on the Principles of Knowledge Representation and Reasoning",
+      "rank": "A*"
+    },
+    {
+      "acronym": "LICS",
+      "title": "IEEE Symposium on Logic in Computer Science",
+      "rank": "A*"
+    },
+    {
+      "acronym": "MICRO",
+      "title": "International Symposium on Microarchitecture",
+      "rank": "A*"
+    },
+    {
+      "acronym": "MOBICOM",
+      "title": "ACM International Conference on Mobile Computing and Networking",
+      "rank": "A*"
+    },
+    {
+      "acronym": "NDSS",
+      "title": "Usenix Network and Distributed System Security Symposium",
+      "rank": "A*"
+    },
+    {
+      "acronym": "NeurIPS",
+      "title": "Advances in Neural Information Processing Systems (was NIPS)",
+      "rank": "A*"
+    },
+    {
+      "acronym": "OSDI",
+      "title": "Usenix Symposium on Operating Systems Design and Implementation",
+      "rank": "A*"
+    },
+    {
+      "acronym": "PERCOM",
+      "title": "IEEE International Conference on Pervasive Computing and Communications",
+      "rank": "A*"
+    },
+    {
+      "acronym": "PLDI",
+      "title": "ACM-SIGPLAN Conference on Programming Language Design and Implementation",
+      "rank": "A*"
+    },
+    {
+      "acronym": "PODC",
+      "title": "ACM Symposium on Principles of Distributed Computing",
+      "rank": "A*"
+    },
+    {
+      "acronym": "PODS",
+      "title": "ACM SIGMOD-SIGACT-SIGART Conference on Principles of Database Systems",
+      "rank": "A*"
+    },
+    {
+      "acronym": "POPL",
+      "title": "ACM-SIGACT Symposium on Principles of Programming Languages",
+      "rank": "A*"
+    },
+    {
+      "acronym": "SIGCOMM",
+      "title": "ACM Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+      "rank": "A*"
+    },
+    {
+      "acronym": "SIGGRAPH",
+      "title": "ACM SIG International Conference on Computer Graphics and Interactive Techniques",
+      "rank": "A*"
+    },
+    {
+      "acronym": "SiggraphA",
+      "title": "SIGGRAPH Asia",
+      "rank": "A*"
+    },
+    {
+      "acronym": "SIGIR",
+      "title": "ACM International Conference on Research and Development in Information Retrieval",
+      "rank": "A*"
+    },
+    {
+      "acronym": "SIGMETRICS",
+      "title": "Measurement and Modeling of Computer Systems",
+      "rank": "A*"
+    },
+    {
+      "acronym": "SIGMOD",
+      "title": "ACM Special Interest Group on Management of Data Conference",
+      "rank": "A*"
+    },
+    {
+      "acronym": "SoCG",
+      "title": "International Symposium on Computational Geometry",
+      "rank": "A*"
+    },
+    {
+      "acronym": "SODA",
+      "title": "ACM/SIAM Symposium on Discrete Algorithms",
+      "rank": "A*"
+    },
+    {
+      "acronym": "SOSP",
+      "title": "ACM SIGOPS Symposium on Operating Systems Principles",
+      "rank": "A*"
+    },
+    {
+      "acronym": "SP",
+      "title": "IEEE Symposium on Security and Privacy",
+      "rank": "A*"
+    },
+    {
+      "acronym": "STOC",
+      "title": "ACM Symposium on Theory of Computing",
+      "rank": "A*"
+    },
+    {
+      "acronym": "UIST",
+      "title": "ACM Symposium on User Interface Software and Technology",
+      "rank": "A*"
+    },
+    {
+      "acronym": "USENIX-Security",
+      "title": "Usenix Security Symposium",
+      "rank": "A*"
+    },
+    {
+      "acronym": "VLDB",
+      "title": "International Conference on Very Large Databases",
+      "rank": "A*"
+    },
+    {
+      "acronym": "VR",
+      "title": "IEEE Conference on Virtual Reality and 3D User Interfaces",
+      "rank": "A*"
+    },
+    {
+      "acronym": "WWW",
+      "title": "International World Wide Web Conference",
+      "rank": "A*"
+    },
+    {
+      "acronym": "AAMAS",
+      "title": "International Joint Conference on Autonomous Agents and Multiagent Systems (previously the International Conference on Multiagent Systems, ICMAS, changed in 2000)",
+      "rank": "A"
+    },
+    {
+      "acronym": "ACSAC",
+      "title": "Annual Computer Security Applications Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "AIED",
+      "title": "International Conference on Artificial Intelligence in Education",
+      "rank": "A"
+    },
+    {
+      "acronym": "AISTATS",
+      "title": "International Conference on Artificial Intelligence and Statistics",
+      "rank": "A"
+    },
+    {
+      "acronym": "ALENEX",
+      "title": "Workshop on Algorithm Engineering and Experiments",
+      "rank": "A"
+    },
+    {
+      "acronym": "APPROX/RANDOM",
+      "title": "International Workshop on Approximation Algorithms for Combinatorial Optimization Problems and International Conference on Randomization and Computation",
+      "rank": "A"
+    },
+    {
+      "acronym": "AsiaCCS",
+      "title": "Asia Conference on Information, Computer and Communications Security",
+      "rank": "A"
+    },
+    {
+      "acronym": "ASIACRYPT",
+      "title": "International Conference on the Theory and Application of Cryptology and Information Security",
+      "rank": "A"
+    },
+    {
+      "acronym": "ASSETS",
+      "title": "International ACM SIGACCESS Conference on Computers and Accessibility",
+      "rank": "A"
+    },
+    {
+      "acronym": "BMVC",
+      "title": "British Machine Vision Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "BPM",
+      "title": "International Conference in Business Process Management",
+      "rank": "A"
+    },
+    {
+      "acronym": "CADE",
+      "title": "International Conference on Automated Deduction",
+      "rank": "A"
+    },
+    {
+      "acronym": "CaiSE",
+      "title": "International Conference on Advanced Information Systems Engineering",
+      "rank": "A"
+    },
+    {
+      "acronym": "CCC",
+      "title": "IEEE Conference on Computational Complexity",
+      "rank": "A"
+    },
+    {
+      "acronym": "CGO",
+      "title": "International Symposium on Code Generation and Optimization",
+      "rank": "A"
+    },
+    {
+      "acronym": "CHES",
+      "title": "Workshop on Cryptographic Hardware and Embedded Systems",
+      "rank": "A"
+    },
+    {
+      "acronym": "CIDR",
+      "title": "Conference on Innovative Data Systems Research",
+      "rank": "A"
+    },
+    {
+      "acronym": "CIKM",
+      "title": "ACM International Conference on Information and Knowledge Management",
+      "rank": "A"
+    },
+    {
+      "acronym": "CoNEXT",
+      "title": "ACM International Conference on Emerging Networking Experiments and Technologies",
+      "rank": "A"
+    },
+    {
+      "acronym": "CP",
+      "title": "International Conference on Principles and Practice of Constraint Programming",
+      "rank": "A"
+    },
+    {
+      "acronym": "CSCW",
+      "title": "ACM Conference on Computer Supported Cooperative Work",
+      "rank": "A"
+    },
+    {
+      "acronym": "CSF",
+      "title": "IEEE Computer Security Foundations Symposium (was CSFW)",
+      "rank": "A"
+    },
+    {
+      "acronym": "DATE",
+      "title": "Design, Automation and Test in Europe Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "DIS",
+      "title": "Designing Interactive Systems",
+      "rank": "A"
+    },
+    {
+      "acronym": "DISC",
+      "title": "International Symposium on Distributed Computing (was WDAG)",
+      "rank": "A"
+    },
+    {
+      "acronym": "DSN",
+      "title": "IEEE/IFIP International Conference on Dependable Systems and Networks",
+      "rank": "A"
+    },
+    {
+      "acronym": "EACL",
+      "title": "European Association for Computational Linguistics",
+      "rank": "A"
+    },
+    {
+      "acronym": "EASE",
+      "title": "International Conference on Evaluation and Assessment in Software Engineering",
+      "rank": "A"
+    },
+    {
+      "acronym": "ECAI",
+      "title": "European Conference on Artificial Intelligence",
+      "rank": "A"
+    },
+    {
+      "acronym": "ECIR",
+      "title": "European Conference on Information Retrieval",
+      "rank": "A"
+    },
+    {
+      "acronym": "ECML PKDD",
+      "title": "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Database (PKDD and ECML combined from 2008)",
+      "rank": "A"
+    },
+    {
+      "acronym": "ECOOP",
+      "title": "European Conference on Object-Oriented Programming",
+      "rank": "A"
+    },
+    {
+      "acronym": "ER",
+      "title": "International Conference on Conceptual Modelling",
+      "rank": "A"
+    },
+    {
+      "acronym": "ESA",
+      "title": "European Symposium on Algorithms",
+      "rank": "A"
+    },
+    {
+      "acronym": "ESEM",
+      "title": "International Symposium on Empirical Software Engineering and Measurement",
+      "rank": "A"
+    },
+    {
+      "acronym": "ESOP",
+      "title": "European Symposium on Programming",
+      "rank": "A"
+    },
+    {
+      "acronym": "ESORICS",
+      "title": "European Symposium On Research In Computer Security",
+      "rank": "A"
+    },
+    {
+      "acronym": "EuroS&P",
+      "title": "IEEE European Symposium on Security and Privacy",
+      "rank": "A"
+    },
+    {
+      "acronym": "EuroSys",
+      "title": "Eurosys Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "FAST",
+      "title": "Conference on File and Storage Technologies",
+      "rank": "A"
+    },
+    {
+      "acronym": "FC",
+      "title": "Financial Cryptography and Data Security Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "FOGA",
+      "title": "Foundations of Genetic Algorithms",
+      "rank": "A"
+    },
+    {
+      "acronym": "FPGA",
+      "title": "ACM Int'l Symposium on Field Programmable Gate Arrays",
+      "rank": "A"
+    },
+    {
+      "acronym": "GD",
+      "title": "Graph Drawing",
+      "rank": "A"
+    },
+    {
+      "acronym": "GECCO",
+      "title": "Genetic and Evolutionary Computations",
+      "rank": "A"
+    },
+    {
+      "acronym": "HotOS",
+      "title": "USENIX Workshop on Hot Topics in Operating Systems",
+      "rank": "A"
+    },
+    {
+      "acronym": "HPDC",
+      "title": "ACM International Symposium on High Performance Distributed Computing",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICCAD",
+      "title": "IEEE/ACM International Conference on Computer-Aided Design",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICDAR",
+      "title": "IEEE International Conference on Document Analysis and Recognition",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICDCS",
+      "title": "International Conference on Distributed Computing Systems",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICDT",
+      "title": "International Conference on Database Theory",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICER",
+      "title": "International Computing Education Research Workshop",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICFP",
+      "title": "International Conference on Functional Programming",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICME",
+      "title": "IEEE International Conference on Multimedia and Expo",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICPC",
+      "title": "IEEE International Conference on Program Comprehension (previously IWPC, changed in 2006)",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICS",
+      "title": "ACM International Conference on Supercomputing",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICSA",
+      "title": "International Conference on Software Architecture (was previously WICSA)",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICSME",
+      "title": "IEEE International Conference on Software Maintenance and Evolution (prior to 2014 was ICSM, IEEE International Conference on Software Maintenance)",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICSOC",
+      "title": "International Conference on Service Oriented Computing",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICST",
+      "title": "International Conference on Software Testing, Verification and Validation",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICWS",
+      "title": "IEEE International Conference on Web Services",
+      "rank": "A"
+    },
+    {
+      "acronym": "ICWSM",
+      "title": "International Conference on Web and Social Media",
+      "rank": "A"
+    },
+    {
+      "acronym": "IEEE VIS",
+      "title": "IEEE Visualization",
+      "rank": "A"
+    },
+    {
+      "acronym": "IJCAR",
+      "title": "International Joint Conference on Automated Reasoning",
+      "rank": "A"
+    },
+    {
+      "acronym": "IMC",
+      "title": "Internet Measurement Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "Interspeech",
+      "title": "Interspeech (combined EuroSpeech and ICSLP in 2000)",
+      "rank": "A"
+    },
+    {
+      "acronym": "IPDPS",
+      "title": "IEEE International Parallel and Distributed Processing Symposium (was IPPS and SPDP)",
+      "rank": "A"
+    },
+    {
+      "acronym": "IROS",
+      "title": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+      "rank": "A"
+    },
+    {
+      "acronym": "ISLPED",
+      "title": "IEEE/ACM International Symposium on Low Power Electronics and Design",
+      "rank": "A"
+    },
+    {
+      "acronym": "ISMB",
+      "title": "Intelligent Systems in Molecular Biology",
+      "rank": "A"
+    },
+    {
+      "acronym": "ISSRE",
+      "title": "International Symposium on Software Reliability Engineering",
+      "rank": "A"
+    },
+    {
+      "acronym": "ISSTA",
+      "title": "International Symposium on Software Testing and Analysis",
+      "rank": "A"
+    },
+    {
+      "acronym": "ISWC",
+      "title": "International Semantic Web Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "ITC",
+      "title": "IEEE International Test Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "ITCS",
+      "title": "Innovations in Theoretical Computer Science",
+      "rank": "A"
+    },
+    {
+      "acronym": "IUI",
+      "title": "International Conference on Intelligent User Interfaces",
+      "rank": "A"
+    },
+    {
+      "acronym": "LAK",
+      "title": "International Conference on Learning Analytics and Knowledge",
+      "rank": "A"
+    },
+    {
+      "acronym": "MICCAI",
+      "title": "Medical Image Computing and Computer-Assisted Intervention",
+      "rank": "A"
+    },
+    {
+      "acronym": "Middleware",
+      "title": "ACM/IFIP/USENIX International Middleware Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "MMSys",
+      "title": "ACM Multimedia Systems Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "Mobisys",
+      "title": "ACM SIGMOBILE International Conference on Mobile Systems, Applications and Services",
+      "rank": "A"
+    },
+    {
+      "acronym": "MODELS",
+      "title": "International Conference on Model Driven Engineering Languages and Systems (Previously UML, changed in 2005)",
+      "rank": "A"
+    },
+    {
+      "acronym": "MSR",
+      "title": "IEEE International Working Conference on Mining Software Repositories",
+      "rank": "A"
+    },
+    {
+      "acronym": "MSWIM",
+      "title": "ACM/IEEE International Conference on Modelling, Analysis and Simulation of Wireless and Mobile Systems",
+      "rank": "A"
+    },
+    {
+      "acronym": "NAACL",
+      "title": "North American Association for Computational Linguistics",
+      "rank": "A"
+    },
+    {
+      "acronym": "OOPSLA",
+      "title": "ACM Conference on Object Oriented Programming Systems Languages and Applications",
+      "rank": "A"
+    },
+    {
+      "acronym": "PETS",
+      "title": "Privacy Enhancing Technologies Symposium (was International Workshop of Privacy Enhancing Technologies)",
+      "rank": "A"
+    },
+    {
+      "acronym": "PPSN",
+      "title": "Parallel Problem Solving from Nature",
+      "rank": "A"
+    },
+    {
+      "acronym": "RAID",
+      "title": "The International Symposium on Research in Attacks, Intrusions and Defenses (was International Symposium on Recent Advances in Intrusion Detection)",
+      "rank": "A"
+    },
+    {
+      "acronym": "RE",
+      "title": "IEEE International Requirements Engineering Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "RecSys",
+      "title": "ACM International Conference on Recommender Systems",
+      "rank": "A"
+    },
+    {
+      "acronym": "RTAS",
+      "title": "IEEE Real-Time and Embedded Technology and Applications Symposium",
+      "rank": "A"
+    },
+    {
+      "acronym": "RTSS",
+      "title": "Real Time Systems Symposium",
+      "rank": "A"
+    },
+    {
+      "acronym": "SANER",
+      "title": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
+      "rank": "A"
+    },
+    {
+      "acronym": "SAT",
+      "title": "International Conference on Theory and Applications of Satisfiability Testing",
+      "rank": "A"
+    },
+    {
+      "acronym": "SC",
+      "title": "International Conference for High Performance Computing, Networking, Storage and Analysis (was Supercomputing Conference)",
+      "rank": "A"
+    },
+    {
+      "acronym": "SDM",
+      "title": "SIAM International Conference on Data Mining",
+      "rank": "A"
+    },
+    {
+      "acronym": "SEAMS",
+      "title": "International Symposium on Software Engineering for Adaptive and Self-Managing Systems",
+      "rank": "A"
+    },
+    {
+      "acronym": "SIGCSE",
+      "title": "ACM Special Interest Group on Computer Science Education Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "SIGSPATIAL",
+      "title": "ACM International Conference on Advances in Geographic Information Systems",
+      "rank": "A"
+    },
+    {
+      "acronym": "SOUPS",
+      "title": "Symposium On Usable Privacy and Security",
+      "rank": "A"
+    },
+    {
+      "acronym": "STACS",
+      "title": "International Symposium on Theoretical Aspects of Computer Science",
+      "rank": "A"
+    },
+    {
+      "acronym": "TACAS",
+      "title": "Tools and Algorithms for Construction and Analysis of Systems",
+      "rank": "A"
+    },
+    {
+      "acronym": "UAI",
+      "title": "Conference in Uncertainty in Artificial Intelligence",
+      "rank": "A"
+    },
+    {
+      "acronym": "UMAP",
+      "title": "International Conference on User Modelling, Adaptation, and Personalization (was AH and UM)",
+      "rank": "A"
+    },
+    {
+      "acronym": "USENIX",
+      "title": "Usenix Annual Technical Conference",
+      "rank": "A"
+    },
+    {
+      "acronym": "WACV",
+      "title": "IEEE Workshop on Applications of Computer Vision",
+      "rank": "A"
+    },
+    {
+      "acronym": "WSDM",
+      "title": "ACM International Conference on Web Search and Data Mining",
+      "rank": "A"
+    },
+    {
+      "acronym": "ACCV",
+      "title": "Asian Conference on Computer Vision",
+      "rank": "B"
+    },
+    {
+      "acronym": "ACII",
+      "title": "International Conference on Affective Computing and Intelligent",
+      "rank": "B"
+    },
+    {
+      "acronym": "ACIIDS",
+      "title": "Asian Conference on Intelligent Information and Database Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "ACIVS",
+      "title": "Advanced Concepts for Intelligent Vision Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "ACM_WiSec",
+      "title": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+      "rank": "B"
+    },
+    {
+      "acronym": "ACNS",
+      "title": "International Conference on Applied Cryptography and Network Security",
+      "rank": "B"
+    },
+    {
+      "acronym": "AFT",
+      "title": "Advances in Financial Technologies",
+      "rank": "B"
+    },
+    {
+      "acronym": "AIME",
+      "title": "International Conference on Artificial Intelligence in Medicine",
+      "rank": "B"
+    },
+    {
+      "acronym": "AiML",
+      "title": "Advances in Modal Logic",
+      "rank": "B"
+    },
+    {
+      "acronym": "AINA",
+      "title": "International Conference on Advanced Information Networking and Applications (was ICOIN)",
+      "rank": "B"
+    },
+    {
+      "acronym": "ALT",
+      "title": "Algorithmic Learning Theory",
+      "rank": "B"
+    },
+    {
+      "acronym": "APBC",
+      "title": "Asia-Pacific Bioinformatics Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "APLAS",
+      "title": "ASIAN Symposium on Programming Languages and Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "ARES",
+      "title": "International Conference on Availability, Reliability and Security",
+      "rank": "B"
+    },
+    {
+      "acronym": "ASONAM",
+      "title": "IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining",
+      "rank": "B"
+    },
+    {
+      "acronym": "ASPDAC",
+      "title": "Asia and South Pacific Design Automation Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "ATVA",
+      "title": "International Symposium on Automated Technology for Verification and Analysis",
+      "rank": "B"
+    },
+    {
+      "acronym": "Automotive_UI",
+      "title": "International ACM Conference on Automotive User Interfaces and Interactive Vehicular Applications",
+      "rank": "B"
+    },
+    {
+      "acronym": "AVI",
+      "title": "Advanced Visual Interfaces",
+      "rank": "B"
+    },
+    {
+      "acronym": "AVSS",
+      "title": "IEEE International Conference on Advanced Video and Signal Based Surveillance",
+      "rank": "B"
+    },
+    {
+      "acronym": "BigData",
+      "title": "IEEE International Conference on Big Data",
+      "rank": "B"
+    },
+    {
+      "acronym": "C&C",
+      "title": "Creativity and Cognition",
+      "rank": "B"
+    },
+    {
+      "acronym": "CAIN",
+      "title": "International Conference on AI Engineering â Software Engineering for AI",
+      "rank": "B"
+    },
+    {
+      "acronym": "CALCO",
+      "title": "Conference on Algebra and Coalgebra in Computer Science",
+      "rank": "B"
+    },
+    {
+      "acronym": "CANS",
+      "title": "International Conference on Cryptology and Network Security",
+      "rank": "B"
+    },
+    {
+      "acronym": "CASC",
+      "title": "Computer Algebra in Scientific Computing",
+      "rank": "B"
+    },
+    {
+      "acronym": "CBMS",
+      "title": "IEEE International Symposium on Computer-Based Medical Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "CC",
+      "title": "International Conference on Compiler Construction",
+      "rank": "B"
+    },
+    {
+      "acronym": "CCGRID",
+      "title": "IEEE International Symposium on Cluster, Cloud and Grid Computing",
+      "rank": "B"
+    },
+    {
+      "acronym": "CEC",
+      "title": "IEEE Congress on Evolutionary Computation",
+      "rank": "B"
+    },
+    {
+      "acronym": "CHASE",
+      "title": "International Conference on Cooperative and Human Aspects of Software Engineering",
+      "rank": "B"
+    },
+    {
+      "acronym": "CHIIR",
+      "title": "ACM SIGIR Conference on Human Information Interaction And Retrieval",
+      "rank": "B"
+    },
+    {
+      "acronym": "CLOUD",
+      "title": "IEEE International Conference on Cloud Computing",
+      "rank": "B"
+    },
+    {
+      "acronym": "CNSM",
+      "title": "International Conference on Network and Service Management (amalgamation of DSOM and related workshops from 2010)",
+      "rank": "B"
+    },
+    {
+      "acronym": "CogSci",
+      "title": "Annual Meeting of the Cognitive Science Society",
+      "rank": "B"
+    },
+    {
+      "acronym": "COLING",
+      "title": "International Conference on Computational Linguistics",
+      "rank": "B"
+    },
+    {
+      "acronym": "COMPSAC",
+      "title": "International Computer Software and Applications Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "CONCUR",
+      "title": "International Conference on Concurrency Theory",
+      "rank": "B"
+    },
+    {
+      "acronym": "CoNLL",
+      "title": "Conference on Computational Natural Language Learning",
+      "rank": "B"
+    },
+    {
+      "acronym": "CoopIS",
+      "title": "International Conference on Cooperative Information Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "CPAIOR",
+      "title": "International Conference on Integration of Artificial Intelligence and Operations Research Techniques in Constraint Programming for Combinatorial Optimization Problems",
+      "rank": "B"
+    },
+    {
+      "acronym": "CPM",
+      "title": "Combinatorial Pattern Matching",
+      "rank": "B"
+    },
+    {
+      "acronym": "CPP",
+      "title": "Certified Programs and Proofs",
+      "rank": "B"
+    },
+    {
+      "acronym": "CSEDU",
+      "title": "International Conference on Computer Supported Education",
+      "rank": "B"
+    },
+    {
+      "acronym": "CSL",
+      "title": "Annual Conference on Computer Science Logic",
+      "rank": "B"
+    },
+    {
+      "acronym": "CT-RSA",
+      "title": "Cryptographers Track at RSA Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "DAS",
+      "title": "International Workshop on Document Analysis Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "DASFAA",
+      "title": "International Conference on Database Systems for Advanced Applications",
+      "rank": "B"
+    },
+    {
+      "acronym": "DaWaK",
+      "title": "Data Warehousing and Knowledge Discovery",
+      "rank": "B"
+    },
+    {
+      "acronym": "DBSEC",
+      "title": "IFIP WG 11.3 Working Conference on Data and Applications Security (also known as DBSEC)",
+      "rank": "B"
+    },
+    {
+      "acronym": "DCC",
+      "title": "Data Compression Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "DCOSS",
+      "title": "IEEE International Conference on Distributed Computing in Sensor Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "DIMVA",
+      "title": "GI International Conference on Detection of Intrusions and Malware, and Vulnerability Assessment",
+      "rank": "B"
+    },
+    {
+      "acronym": "DNA",
+      "title": "DNA Computing and Molecular Programming",
+      "rank": "B"
+    },
+    {
+      "acronym": "DocEng",
+      "title": "ACM Symposium on Document Engineering",
+      "rank": "B"
+    },
+    {
+      "acronym": "DS",
+      "title": "Discovery Science",
+      "rank": "B"
+    },
+    {
+      "acronym": "DSAA",
+      "title": "IEEE International Conference on Data Science and Advanced Analytics",
+      "rank": "B"
+    },
+    {
+      "acronym": "e-Science",
+      "title": "IEEE International Conference on e-Science and Grid Computing",
+      "rank": "B"
+    },
+    {
+      "acronym": "EC-TEL",
+      "title": "European Conference on Technology Enhanced Learning",
+      "rank": "B"
+    },
+    {
+      "acronym": "ECMFA",
+      "title": "European Conference on Modelling Foundations and Applications",
+      "rank": "B"
+    },
+    {
+      "acronym": "ECRTS",
+      "title": "Euromicro Conference on Real-Time Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "ECSA",
+      "title": "European Conference on Software Architecture",
+      "rank": "B"
+    },
+    {
+      "acronym": "ECSCW",
+      "title": "European Conference on Computer Supported Cooperative Work",
+      "rank": "B"
+    },
+    {
+      "acronym": "EDBT",
+      "title": "Extending Database Technology",
+      "rank": "B"
+    },
+    {
+      "acronym": "EDM",
+      "title": "Educational Data Mining",
+      "rank": "B"
+    },
+    {
+      "acronym": "EDOC",
+      "title": "IEEE International Enterprise Distributed Object Computing Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "EKAW",
+      "title": "International Conference on Knowledge Engineering and Knowledge Management",
+      "rank": "B"
+    },
+    {
+      "acronym": "EMAS",
+      "title": "EMAS (merger of DALT, AOSE and PROMAS)",
+      "rank": "B"
+    },
+    {
+      "acronym": "ENASE",
+      "title": "International Conference on Evaluation of Novel Approaches to Software Engineering",
+      "rank": "B"
+    },
+    {
+      "acronym": "ESANN",
+      "title": "European Symposium on Artificial Neural Networks",
+      "rank": "B"
+    },
+    {
+      "acronym": "ESWC",
+      "title": "Extended Semantic Web Conference (was European Semantic Web Conference)",
+      "rank": "B"
+    },
+    {
+      "acronym": "ETRA",
+      "title": "Eye Tracking Research and Applications",
+      "rank": "B"
+    },
+    {
+      "acronym": "ETS",
+      "title": "IEEE European Test Symposium",
+      "rank": "B"
+    },
+    {
+      "acronym": "EUROGP",
+      "title": "European Conference on Genetic Programming",
+      "rank": "B"
+    },
+    {
+      "acronym": "EuroPar",
+      "title": "International European Conference on Parallel and Distributed Computing (was International Conference on Parallel Processing)",
+      "rank": "B"
+    },
+    {
+      "acronym": "EuroSPI",
+      "title": "European SPI",
+      "rank": "B"
+    },
+    {
+      "acronym": "EuroVis",
+      "title": "Eurographics/IEEE Symposium on Visualization",
+      "rank": "B"
+    },
+    {
+      "acronym": "EvoApplications",
+      "title": "International Conference on Applications of Evolutionary Computation",
+      "rank": "B"
+    },
+    {
+      "acronym": "EvoCOP",
+      "title": "European Conference on Evolutionary Computation in Combinatorial Optimisation",
+      "rank": "B"
+    },
+    {
+      "acronym": "EWSN",
+      "title": "International Conference on Embedded Wireless Systems and Networks (wasEuropean Conference on Wireless Sensor Networks)",
+      "rank": "B"
+    },
+    {
+      "acronym": "FASE",
+      "title": "Fundamental Approaches to Software Engineering",
+      "rank": "B"
+    },
+    {
+      "acronym": "FCT",
+      "title": "International Symposium on Fundamentals of Computation Theory",
+      "rank": "B"
+    },
+    {
+      "acronym": "FG",
+      "title": "IEEE International Conference on Automatic Face and Gesture Recognition",
+      "rank": "B"
+    },
+    {
+      "acronym": "FM",
+      "title": "International Symposium on Formal Methods (was Formal Methods Europe FME)",
+      "rank": "B"
+    },
+    {
+      "acronym": "FMCAD",
+      "title": "Formal Methods in Computer-Aided Design",
+      "rank": "B"
+    },
+    {
+      "acronym": "FOSSACS",
+      "title": "Foundations of Software Science and Computational Structures",
+      "rank": "B"
+    },
+    {
+      "acronym": "FPL",
+      "title": "Field Programmable Logic and Applications",
+      "rank": "B"
+    },
+    {
+      "acronym": "FSCD",
+      "title": "International Conference on Formal Structures for Computation and Deduction",
+      "rank": "B"
+    },
+    {
+      "acronym": "FUZZ-IEEE",
+      "title": "IEEE International Conference on Fuzzy Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "GI",
+      "title": "Graphics Interface",
+      "rank": "B"
+    },
+    {
+      "acronym": "GLOBECOM",
+      "title": "IEEE Global Telecommunications Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "GPCE",
+      "title": "International Conference on Generative Programming and Component Engineering",
+      "rank": "B"
+    },
+    {
+      "acronym": "Group",
+      "title": "ACM Special Interest Group on Supporting Group Work (was SIGGRoup)",
+      "rank": "B"
+    },
+    {
+      "acronym": "HAI",
+      "title": "Human-Agent Interaction",
+      "rank": "B"
+    },
+    {
+      "acronym": "HCOMP",
+      "title": "AAAI Conference on Human Computation and Crowdsourcing",
+      "rank": "B"
+    },
+    {
+      "acronym": "I3DG",
+      "title": "ACM-SIGRAPH Interactive 3D Graphics and Games",
+      "rank": "B"
+    },
+    {
+      "acronym": "IC2E",
+      "title": "International Conference on Cloud Engineering",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICAART",
+      "title": "International Conference on Agents and Artificial Intelligence",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICALT",
+      "title": "IEEE International Conference on Advanced Learning Technologies",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICCCI",
+      "title": "International Conference on Computational Collective Intelligence",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICCCN",
+      "title": "International Conference on Computer Communication and Networks",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICCP",
+      "title": "IEEE International Conference on Computational Photography",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICECCS",
+      "title": "IEEE International Conference on Engineering of Complex Computer Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICFHR",
+      "title": "International Conference on Frontiers of Handwriting Recognition",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICGT",
+      "title": "International Conference on Graph Transformations",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICIP",
+      "title": "IEEE International Conference on Image Processing",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICLP",
+      "title": "International Conference on Logic Programming",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICMI",
+      "title": "International Conference on Multimodal Interaction (was International Conference on Multimodal Interfaces)",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICMR",
+      "title": "International Conference on Multimedia Retrieval (previously MIR)",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICNP",
+      "title": "International Conference on Network Protocols",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICONIP",
+      "title": "International Conference on Neural Information Processing",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICPADS",
+      "title": "International Conference on Parallel and Distributed Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICPE",
+      "title": "ACM/SPEC International Conference on Performance Engineering",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICPM",
+      "title": "International Conference on Process Mining",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICPP",
+      "title": "International Conference on Parallel Processing",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICPR",
+      "title": "International Conference on Pattern Recognition",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICSR",
+      "title": "International Conference on Software Reuse",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICSSP",
+      "title": "International Conference on Software and System Processes (was ICSP prior to 2011)",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICTAI",
+      "title": "International Conference on Tools with Artificial Intelligence",
+      "rank": "B"
+    },
+    {
+      "acronym": "ICWE",
+      "title": "International Conference on Web Engineering",
+      "rank": "B"
+    },
+    {
+      "acronym": "IDA",
+      "title": "Intelligent Data Analysis",
+      "rank": "B"
+    },
+    {
+      "acronym": "IDC",
+      "title": "Interaction Design and Children (ACM)",
+      "rank": "B"
+    },
+    {
+      "acronym": "IE",
+      "title": "The International Conference on Intelligent Environments",
+      "rank": "B"
+    },
+    {
+      "acronym": "IEEE CCNC",
+      "title": "IEEE Consumer Communications and Networking Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "IEEE SSE",
+      "title": "IEEE International Conference on Software Services Engineering (previously IEEE International Conference on Services Computing SCC)",
+      "rank": "B"
+    },
+    {
+      "acronym": "IEEE-IV",
+      "title": "Intelligent Vehicles Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "IFIP SEC",
+      "title": "IFIP Information Security & Privacy Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "IFM",
+      "title": "Integrated Formal Methods",
+      "rank": "B"
+    },
+    {
+      "acronym": "IJCB",
+      "title": "International Joint Conference on Biometrics",
+      "rank": "B"
+    },
+    {
+      "acronym": "IJCNLP",
+      "title": "International Joint Conference on Natural Language Processing",
+      "rank": "B"
+    },
+    {
+      "acronym": "IJCNN",
+      "title": "IEEE International Joint Conference on Neural Networks",
+      "rank": "B"
+    },
+    {
+      "acronym": "ILP",
+      "title": "Inductive Logic Programming",
+      "rank": "B"
+    },
+    {
+      "acronym": "IM",
+      "title": "IFIP/IEEE International Symposium on Integrated Management (even years sharing with NOMS)",
+      "rank": "B"
+    },
+    {
+      "acronym": "INLG",
+      "title": "International Natural Language Generation Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "Interact",
+      "title": "IFIP TC13 Conference on Human-Computer Interaction",
+      "rank": "B"
+    },
+    {
+      "acronym": "IPCO",
+      "title": "Conference on Integer Programming and Combinatorial Optimization",
+      "rank": "B"
+    },
+    {
+      "acronym": "IPEC",
+      "title": "International Symposium on Parameterized and Exact Computation (was IWPEC pre 2004)",
+      "rank": "B"
+    },
+    {
+      "acronym": "ISAAC",
+      "title": "International Symposium on Algorithms and Computation",
+      "rank": "B"
+    },
+    {
+      "acronym": "ISIT",
+      "title": "IEEE International Symposium on Information Theory",
+      "rank": "B"
+    },
+    {
+      "acronym": "ISPASS",
+      "title": "IEEE International Symposium on Performance Analysis of Systems and Software",
+      "rank": "B"
+    },
+    {
+      "acronym": "ISSAC",
+      "title": "International Symposium on Symbolic and Algebraic Computation",
+      "rank": "B"
+    },
+    {
+      "acronym": "ITiCSE",
+      "title": "Annual Conference on Innovation and Technology in Computer Science Education",
+      "rank": "B"
+    },
+    {
+      "acronym": "ITP",
+      "title": "Conference on Interactive Theorem Proving (previously TPHOLs, changed in 2009)",
+      "rank": "B"
+    },
+    {
+      "acronym": "ITS",
+      "title": "International Conference on Intelligent Tutoring Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "ITW",
+      "title": "Information Theory Workshop",
+      "rank": "B"
+    },
+    {
+      "acronym": "IVA",
+      "title": "Intelligent Virtual Agents",
+      "rank": "B"
+    },
+    {
+      "acronym": "IWCMC",
+      "title": "ACM International Wireless Communications and Mobile Computing Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "IWQoS",
+      "title": "IEEE International Workshop on Quality of Service",
+      "rank": "B"
+    },
+    {
+      "acronym": "JELIA",
+      "title": "Logics in Artificial Intelligence, European Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "K-CAP",
+      "title": "Knowledge capture",
+      "rank": "B"
+    },
+    {
+      "acronym": "KES",
+      "title": "International Conference on Knowledge-Based and Intelligent Information and Engineering Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "L@S",
+      "title": "ACM Conference on Learning @ Scale",
+      "rank": "B"
+    },
+    {
+      "acronym": "LATIN",
+      "title": "International Symposium on Latin American Theoretical Informatics",
+      "rank": "B"
+    },
+    {
+      "acronym": "LCN",
+      "title": "IEEE Conference on Local Computer Networks",
+      "rank": "B"
+    },
+    {
+      "acronym": "LCTES",
+      "title": "ACM SIGPLAN Conference on Languages, Compilers and Tools for Embedded Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "LPAR",
+      "title": "Logic Programming and Automated Reasoning",
+      "rank": "B"
+    },
+    {
+      "acronym": "LPNMR",
+      "title": "International Conference on Logic Programming and Non-monotonic Reasoning",
+      "rank": "B"
+    },
+    {
+      "acronym": "LREC",
+      "title": "Language Resources and Evaluation Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "MASCOTS",
+      "title": "Symposium Model Analysis and Simulation of Computer and Telecommunications Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "MASS",
+      "title": "IEEE International Conference on Mobile Ad-hoc and Sensor Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "MDAI",
+      "title": "International Conference on Modelling Decisions for Artificial Intelligence",
+      "rank": "B"
+    },
+    {
+      "acronym": "MDM",
+      "title": "International Conference on Mobile Data Management",
+      "rank": "B"
+    },
+    {
+      "acronym": "MFCS",
+      "title": "International Symposium on Mathematical Foundations of Computer Science",
+      "rank": "B"
+    },
+    {
+      "acronym": "MFPS",
+      "title": "International Conference on Mathematical Foundations of Programming Semantics",
+      "rank": "B"
+    },
+    {
+      "acronym": "MMM",
+      "title": "International Conference on Multimedia Modelling",
+      "rank": "B"
+    },
+    {
+      "acronym": "MOBIHOC",
+      "title": "ACM Symposium on Mobile Ad Hoc Networking and Computing",
+      "rank": "B"
+    },
+    {
+      "acronym": "MobileHCI",
+      "title": "International Conference on Human-Computer Interaction with Mobile Devices and Services",
+      "rank": "B"
+    },
+    {
+      "acronym": "MPC",
+      "title": "Mathematics of Program Construction",
+      "rank": "B"
+    },
+    {
+      "acronym": "MUM",
+      "title": "Mobile and Ubiquitous Multimedia (ACM)",
+      "rank": "B"
+    },
+    {
+      "acronym": "NCA",
+      "title": "IEEE International Symposium on Network Computing and Applications",
+      "rank": "B"
+    },
+    {
+      "acronym": "NetSoft",
+      "title": "International Conference on Network Softwarization",
+      "rank": "B"
+    },
+    {
+      "acronym": "Networking",
+      "title": "IFIP International Conference on Networking",
+      "rank": "B"
+    },
+    {
+      "acronym": "NOMS",
+      "title": "IEEE Network Operations and Management Symposium",
+      "rank": "B"
+    },
+    {
+      "acronym": "NOSSDAV",
+      "title": "Network and Operating System Support for Digital Audio and Video",
+      "rank": "B"
+    },
+    {
+      "acronym": "NSS",
+      "title": "International Conference on network and System Security",
+      "rank": "B"
+    },
+    {
+      "acronym": "OPODIS",
+      "title": "International Conference on Principles of Distributed Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "PacificVis",
+      "title": "IEEE Pacific Visualization Symposium (was APVIS)",
+      "rank": "B"
+    },
+    {
+      "acronym": "PACT",
+      "title": "International Conference on Parallel Architecture and Compilation Techniques",
+      "rank": "B"
+    },
+    {
+      "acronym": "PADS",
+      "title": "ACM SIGSIM Conference on Principles of Advanced Discrete Simulation (was Parallel and Distributed Simulation)",
+      "rank": "B"
+    },
+    {
+      "acronym": "PAKDD",
+      "title": "Pacific-Asia Conference on Knowledge Discovery and Data Mining",
+      "rank": "B"
+    },
+    {
+      "acronym": "PAM",
+      "title": "Passive and Active Measurement Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "Persuasive",
+      "title": "International Conference on Persuasive Technology",
+      "rank": "B"
+    },
+    {
+      "acronym": "Petri Nets",
+      "title": "International Conference on the Application and Theory of Petri Nets and Concurrency",
+      "rank": "B"
+    },
+    {
+      "acronym": "PIMRC",
+      "title": "IEEE International Symposium on Personal and Indoor Mobile Radio Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "PKC",
+      "title": "International Conference on Practice and Theory in Public Key Cryptography",
+      "rank": "B"
+    },
+    {
+      "acronym": "PPoPP",
+      "title": "Principles and Practice of Parallel Programming",
+      "rank": "B"
+    },
+    {
+      "acronym": "PRICAI",
+      "title": "Pacific Rim International Conference on Artificial Intelligence",
+      "rank": "B"
+    },
+    {
+      "acronym": "PRIMA",
+      "title": "International Conference on Principles of Practice in Multi-Agent Systems (prior to 2009 was Pacific Rim International Workshop on Multi-Agents)",
+      "rank": "B"
+    },
+    {
+      "acronym": "PROFES",
+      "title": "Product Focused Software Process Improvement",
+      "rank": "B"
+    },
+    {
+      "acronym": "QoMEX",
+      "title": "International Conference on Quality of Multimedia Experience",
+      "rank": "B"
+    },
+    {
+      "acronym": "RCIS",
+      "title": "International Conference on Research Challenges in Information Science",
+      "rank": "B"
+    },
+    {
+      "acronym": "RECOMB",
+      "title": "International Conference on Computational Molecular Biology",
+      "rank": "B"
+    },
+    {
+      "acronym": "REFSQ",
+      "title": "International Workshop on Requirements Engineering: Foundation for Software Quality",
+      "rank": "B"
+    },
+    {
+      "acronym": "RO-MAN",
+      "title": "IEEE International Conference on Robot and Human Interactive Communication",
+      "rank": "B"
+    },
+    {
+      "acronym": "RTCSA",
+      "title": "International Conference on Embedded and Real Time Computing Systems and Applications",
+      "rank": "B"
+    },
+    {
+      "acronym": "RuleML+RR",
+      "title": "International Joint Conference on Rules and Reasoning",
+      "rank": "B"
+    },
+    {
+      "acronym": "RV",
+      "title": "International Conference on Runtime Verification (was workshop pre 2010)",
+      "rank": "B"
+    },
+    {
+      "acronym": "SAC",
+      "title": "Selected Areas in Cryptography",
+      "rank": "B"
+    },
+    {
+      "acronym": "SAFECOMP",
+      "title": "International Conference on Computer Safety, Reliability and Security",
+      "rank": "B"
+    },
+    {
+      "acronym": "SAGT",
+      "title": "International Symposium on Algorithmic Game Theory",
+      "rank": "B"
+    },
+    {
+      "acronym": "SAP",
+      "title": "ACM Symposium on Applied Perception",
+      "rank": "B"
+    },
+    {
+      "acronym": "SAS",
+      "title": "Static Analysis Symposium",
+      "rank": "B"
+    },
+    {
+      "acronym": "SCA",
+      "title": "ACM SIGGRAPH/Eurographics Symposium on Computer Animation",
+      "rank": "B"
+    },
+    {
+      "acronym": "SEA",
+      "title": "International Symposium on Experimental Algorithms",
+      "rank": "B"
+    },
+    {
+      "acronym": "SEAA",
+      "title": "Euromicro Conference on Software Engineering and Advanced Applications",
+      "rank": "B"
+    },
+    {
+      "acronym": "SECON",
+      "title": "IEEE International Conference on Sensing, Communication and Networking",
+      "rank": "B"
+    },
+    {
+      "acronym": "SEFM",
+      "title": "International Conference on Software Engineering and Formal Methods",
+      "rank": "B"
+    },
+    {
+      "acronym": "SERVICES",
+      "title": "IEEE Congress on Services",
+      "rank": "B"
+    },
+    {
+      "acronym": "SGP",
+      "title": "Symposium on Geometry Processing",
+      "rank": "B"
+    },
+    {
+      "acronym": "SIGdial",
+      "title": "Annual Meeting of the Special Interest Group on Discourse and Dialog",
+      "rank": "B"
+    },
+    {
+      "acronym": "SIROCCO",
+      "title": "International Colloquium on Structural Information and Communication Complexity",
+      "rank": "B"
+    },
+    {
+      "acronym": "SISAP",
+      "title": "International Conference on Similarity Search and Applications",
+      "rank": "B"
+    },
+    {
+      "acronym": "SLE",
+      "title": "International Conference on Software Language Engineering",
+      "rank": "B"
+    },
+    {
+      "acronym": "SmartComp",
+      "title": "IEEE International Conference on Smart Computing",
+      "rank": "B"
+    },
+    {
+      "acronym": "SMC",
+      "title": "IEEE Conference on Systems, Man and Cybernetics",
+      "rank": "B"
+    },
+    {
+      "acronym": "SoCS",
+      "title": "The Symposium of Combinatorial Search",
+      "rank": "B"
+    },
+    {
+      "acronym": "SOFSEM",
+      "title": "Current Trends in Theory and Practice of Computer Science",
+      "rank": "B"
+    },
+    {
+      "acronym": "SPAA",
+      "title": "Symposium on Parallelism in Algorithms and Architectures",
+      "rank": "B"
+    },
+    {
+      "acronym": "SPLC",
+      "title": "Software Product Lines Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "SRDS",
+      "title": "Symposium on Reliable Distributed Systems",
+      "rank": "B"
+    },
+    {
+      "acronym": "SSBSE",
+      "title": "International Symposium on Search Based Software Engineering",
+      "rank": "B"
+    },
+    {
+      "acronym": "SSDBM",
+      "title": "International Conference on Scientific and Statistical Data Base Management",
+      "rank": "B"
+    },
+    {
+      "acronym": "SSPR",
+      "title": "Structural and Syntactical Pattern Recognition",
+      "rank": "B"
+    },
+    {
+      "acronym": "SSTD",
+      "title": "International Symposium on Spatial and Temporal Databases",
+      "rank": "B"
+    },
+    {
+      "acronym": "TABLEAUX",
+      "title": "International Conference on Theorem Proving with Analytic Tableaux and Related Methods",
+      "rank": "B"
+    },
+    {
+      "acronym": "TARK",
+      "title": "Theoretical Aspects of Rationality and Knowledge",
+      "rank": "B"
+    },
+    {
+      "acronym": "TCC",
+      "title": "Theory of Cryptography Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "TechDebt",
+      "title": "International Conference on Technical Debt",
+      "rank": "B"
+    },
+    {
+      "acronym": "TEI",
+      "title": "Tangible, Embedded, and Embodied Interaction",
+      "rank": "B"
+    },
+    {
+      "acronym": "TPDL",
+      "title": "International Conference on Theory and Practice of Digital Libraries (was ECDL until 2010)",
+      "rank": "B"
+    },
+    {
+      "acronym": "TrustBus",
+      "title": "International Conference on Trust, Privacy and Security in Digital Business",
+      "rank": "B"
+    },
+    {
+      "acronym": "TrustCom",
+      "title": "International Conference on Trust, Security and Privacy in Computing and Communications",
+      "rank": "B"
+    },
+    {
+      "acronym": "VEE",
+      "title": "International Conference on Virtual Execution Environments",
+      "rank": "B"
+    },
+    {
+      "acronym": "VISSOFT",
+      "title": "IEEE International Working Conference on Software Visualisation",
+      "rank": "B"
+    },
+    {
+      "acronym": "VL/HCC",
+      "title": "IEEE Symposium on Visual Languages and Human-Centric Computing (was VL)",
+      "rank": "B"
+    },
+    {
+      "acronym": "VMCAI",
+      "title": "Verification, Model Checking and Abstract Interpretation",
+      "rank": "B"
+    },
+    {
+      "acronym": "VRST",
+      "title": "ACM Virtual Reality Software and Technology",
+      "rank": "B"
+    },
+    {
+      "acronym": "VTC",
+      "title": "IEEE Vehicular Technology Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "WADS",
+      "title": "Algorithms and Data Structures Symposium (was Workshop on Algorithms and Data Structures)",
+      "rank": "B"
+    },
+    {
+      "acronym": "WALCOM",
+      "title": "International Conference and Workshops on Algorithms and Computation",
+      "rank": "B"
+    },
+    {
+      "acronym": "WAOA",
+      "title": "Workshop on Approximation and Online Algorithms",
+      "rank": "B"
+    },
+    {
+      "acronym": "WCNC",
+      "title": "IEEE Wireless Communications and Networking Conference",
+      "rank": "B"
+    },
+    {
+      "acronym": "WG",
+      "title": "International Workshop on Graph-Theoretic Concepts in Computer Science",
+      "rank": "B"
+    },
+    {
+      "acronym": "WI",
+      "title": "IEEE/WIC/ACM International Conference on Web Intelligence (previously joint with Intelligent Agent Technology WI-IAT)",
+      "rank": "B"
+    },
+    {
+      "acronym": "WiMob",
+      "title": "IEEE International Conference on Wireless and Mobile Computing, Networking and Communications",
+      "rank": "B"
+    },
+    {
+      "acronym": "WiOpt",
+      "title": "International Symposium on Modelling and Optimization in Mobile, Ad Hoc, and Wireless Networks",
+      "rank": "B"
+    },
+    {
+      "acronym": "WISE",
+      "title": "International Conference on Web Information Systems Engineering",
+      "rank": "B"
+    },
+    {
+      "acronym": "XP",
+      "title": "Conference on Agile Software Development",
+      "rank": "B"
+    },
+    {
+      "acronym": "AAAC",
+      "title": "Symposium of Asian Association for Algorithms and Computation",
+      "rank": "C"
+    },
+    {
+      "acronym": "AAIM",
+      "title": "Conference on Algorithmic Aspects in Information and Management",
+      "rank": "C"
+    },
+    {
+      "acronym": "ABZ",
+      "title": "International Conference Abstract State Machines, Alloy, B, TLA, VDM, and Z (Previously International Conference of B and Z Users, ZB, changed in 2008)",
+      "rank": "C"
+    },
+    {
+      "acronym": "ACC",
+      "title": "Applied Computing Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "ACE",
+      "title": "ACM International Conference on Advances in Computer Entertainment (merged with DIMEA, Digital Interactive Media in Entertainment and Arts, in 2009)",
+      "rank": "C"
+    },
+    {
+      "acronym": "ACHI",
+      "title": "International Conference on Advances in Computer-Human Interactions",
+      "rank": "C"
+    },
+    {
+      "acronym": "ACML",
+      "title": "Asian Conference on Machine Learning",
+      "rank": "C"
+    },
+    {
+      "acronym": "ADBIS",
+      "title": "Symposium on Advances in DB and Information Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "ADMA",
+      "title": "International Conference on Advanced Data Mining and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "AICCSA",
+      "title": "ACS/IEEE International Conference on Computer Systems and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "AIES",
+      "title": "AAAI/ACM Conference on AI, Ethics, and Society",
+      "rank": "C"
+    },
+    {
+      "acronym": "Algosensors",
+      "title": "International Symposium on Algorithms and Experiments for  Wireless Networks",
+      "rank": "C"
+    },
+    {
+      "acronym": "ALIFE",
+      "title": "International Conference on the Simulation and Synthesis of Living Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "AofA",
+      "title": "International Conference on Probabilistic, Combinatorial, and Asymptotic Methods in the Analysis of Algorithms (was Conference on Analysis of Algorithms)",
+      "rank": "C"
+    },
+    {
+      "acronym": "APCC",
+      "title": "Asia Pacific Conference on Communications",
+      "rank": "C"
+    },
+    {
+      "acronym": "APNOMS",
+      "title": "Asia-Pacific Network Operations and Management Symposium",
+      "rank": "C"
+    },
+    {
+      "acronym": "APORS",
+      "title": "Conference of the Association of Asian-Pacific Operational Research Societies",
+      "rank": "C"
+    },
+    {
+      "acronym": "APSCC",
+      "title": "Asia-Pacific Services Computing Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "APSEC",
+      "title": "Asia-Pacific Software Engineering Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "APWEB",
+      "title": "Web and Big Data",
+      "rank": "C"
+    },
+    {
+      "acronym": "ARITH",
+      "title": "IEEE Symposium on Computer Arithmetic",
+      "rank": "C"
+    },
+    {
+      "acronym": "AROB",
+      "title": "International Symposium on Artificial Life and Robotics",
+      "rank": "C"
+    },
+    {
+      "acronym": "ArtsIT",
+      "title": "ArtsIT, Interactivity & Game Creation (was International Conference on Arts and Technology)",
+      "rank": "C"
+    },
+    {
+      "acronym": "ASRU",
+      "title": "IEEE Automatic Speech Recognition and Understanding Workshop",
+      "rank": "C"
+    },
+    {
+      "acronym": "AST",
+      "title": "Automation of Software Test",
+      "rank": "C"
+    },
+    {
+      "acronym": "ATC",
+      "title": "International Conference on Advanced and Trusted Computing (was International Conference on Autonomic and Trusted Computing)",
+      "rank": "C"
+    },
+    {
+      "acronym": "ATMOS",
+      "title": "Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "BDCAT",
+      "title": "IEEE/ACM International Conference on Big Data Computing, Applications and Technologies",
+      "rank": "C"
+    },
+    {
+      "acronym": "BIBE",
+      "title": "IEEE Bioinformatics and Bioengineering",
+      "rank": "C"
+    },
+    {
+      "acronym": "Broadnets",
+      "title": "International Conference on Broadband Communications, Networks and Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "BSN",
+      "title": "Body Sensor Networks",
+      "rank": "C"
+    },
+    {
+      "acronym": "CAADRIA",
+      "title": "Association for Computer-Aided Architectural Design Research in Asia (CAADRIA) annual conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "CAINE",
+      "title": "ISCA International Conference on Computer Applications in Industry and Engineering",
+      "rank": "C"
+    },
+    {
+      "acronym": "CAIP",
+      "title": "International Conference on Computer Analysis of Images and Patterns",
+      "rank": "C"
+    },
+    {
+      "acronym": "CAivDE",
+      "title": "Computer Animation, Information Visualisation, and Digital Effects",
+      "rank": "C"
+    },
+    {
+      "acronym": "CARDIS",
+      "title": "Smart Card Research and Advanced Application Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "CBMI",
+      "title": "IEEE International Conference on Content-Based Multimedia Indexing",
+      "rank": "C"
+    },
+    {
+      "acronym": "CCA",
+      "title": "International Conference on Computability and Complexity in Analysis",
+      "rank": "C"
+    },
+    {
+      "acronym": "CD-MAKE",
+      "title": "International Cross-Domain Conference for Machine Learning and Knowledge Extraction",
+      "rank": "C"
+    },
+    {
+      "acronym": "CDVE",
+      "title": "Cooperative Design, Visualization, and Engineering",
+      "rank": "C"
+    },
+    {
+      "acronym": "CGI",
+      "title": "Computer Graphics International",
+      "rank": "C"
+    },
+    {
+      "acronym": "CHIRA",
+      "title": "International Conference on Computer-Human Interaction Research and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "CIAA",
+      "title": "International Conference on Implementation and Application of Automata",
+      "rank": "C"
+    },
+    {
+      "acronym": "CIAC",
+      "title": "International Conference on Algorithms and Complexity (was Italian Conference )",
+      "rank": "C"
+    },
+    {
+      "acronym": "CIARP",
+      "title": "IberoAmerican Congress on Pattern Recognition",
+      "rank": "C"
+    },
+    {
+      "acronym": "CIBCB",
+      "title": "IEEE Symposium on Computational Intelligence in Bioinformatics and Computational Biology",
+      "rank": "C"
+    },
+    {
+      "acronym": "CICLING",
+      "title": "International Conference on Intelligent Text Processing and Computational Linguistics",
+      "rank": "C"
+    },
+    {
+      "acronym": "CICM",
+      "title": "Conference on Intelligent Computer Mathematics",
+      "rank": "C"
+    },
+    {
+      "acronym": "CIDM",
+      "title": "IEEE Symposium on Computational Intelligence and Data Mining",
+      "rank": "C"
+    },
+    {
+      "acronym": "CiE",
+      "title": "Computability in Europe: Logic and Theory of Algorithms",
+      "rank": "C"
+    },
+    {
+      "acronym": "CIMA",
+      "title": "International Workshop on Combinations of Intelligent Methods and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "CIS",
+      "title": "IEEE International Conference on Cybernetics and Intelligent Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "CISIS",
+      "title": "International Conference on Complex, Intelligent and Software Intensive Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "CIT",
+      "title": "IEEE International Conference on Computer and Information Technology",
+      "rank": "C"
+    },
+    {
+      "acronym": "CLEI",
+      "title": "Latin American Conference on Informatics",
+      "rank": "C"
+    },
+    {
+      "acronym": "CLOSER",
+      "title": "International Conference on Cloud Computing and Services Science",
+      "rank": "C"
+    },
+    {
+      "acronym": "CloudCom",
+      "title": "IEEE International Conference on Cloud Computing Technology and Science (International Conference on Cloud Computing pre 2010)",
+      "rank": "C"
+    },
+    {
+      "acronym": "CLUSTER",
+      "title": "IEEE International Conference on Cluster Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "COCOA",
+      "title": "Conference on Combinatorial Optimization and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "CoDIT",
+      "title": "International Conference on Control, Decision and Information Technologies",
+      "rank": "C"
+    },
+    {
+      "acronym": "COG",
+      "title": "Conference on Games (was Computational Intelligence and Games CIG)",
+      "rank": "C"
+    },
+    {
+      "acronym": "COINE",
+      "title": "International Workshop on Coordination, Organizations, Institutions, Norms and Ethics for Governance of Multi-Agent Systems (Ethics added 2020)",
+      "rank": "C"
+    },
+    {
+      "acronym": "CollaborateCom",
+      "title": "International Conference on Collaborative Computing: Networks, Applications and Worksharing",
+      "rank": "C"
+    },
+    {
+      "acronym": "COMMA",
+      "title": "International Conference on Computational Models of Argument",
+      "rank": "C"
+    },
+    {
+      "acronym": "COMPASS",
+      "title": "The ACM SIGCAS/SIGCHI Conference on Computing and Sustainable Societies",
+      "rank": "C"
+    },
+    {
+      "acronym": "COMPLEXIS",
+      "title": "International Conference on Complexity, Future Information Systems and Risk",
+      "rank": "C"
+    },
+    {
+      "acronym": "Coordination",
+      "title": "International Conference on Coordination Models and Languages",
+      "rank": "C"
+    },
+    {
+      "acronym": "COPLAS",
+      "title": "Workshop on Constraint Satisfaction for Planning and Scheduling",
+      "rank": "C"
+    },
+    {
+      "acronym": "CRiSIS",
+      "title": "International Conference on Risks and Security of Internet and Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "CRITIS",
+      "title": "International Workshop on Critical Information Infrastructures Security",
+      "rank": "C"
+    },
+    {
+      "acronym": "CSCWD",
+      "title": "International Conference on Computer Supported Cooperative Work in Design",
+      "rank": "C"
+    },
+    {
+      "acronym": "CSEET",
+      "title": "Conference on Software Engineering Education and Training (previously Conference is Software Engineering Education, CSEE, changed in 1997)",
+      "rank": "C"
+    },
+    {
+      "acronym": "CTW",
+      "title": "Cologne-Twente Workshop on Graphs and Combinatorial Optimization",
+      "rank": "C"
+    },
+    {
+      "acronym": "CW",
+      "title": "International Conference on Cyberworlds (was International Symposium on Cyberworlds)",
+      "rank": "C"
+    },
+    {
+      "acronym": "DAFX",
+      "title": "Digital Audio Effects Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "DAIS",
+      "title": "IFIP International Conference on Distributed Applications and Interoperable Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "DaMoN",
+      "title": "International Workshop on Data Management on New Hardware",
+      "rank": "C"
+    },
+    {
+      "acronym": "DASC",
+      "title": "International Conference on Dependable, Autonomic and Secure Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "DATA",
+      "title": "International Conference on Data Science, Technology and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "DC",
+      "title": "International Conference on Dublin Core and Metadata Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "DDECS",
+      "title": "International Symposium on Design and Diagnostics of Electronic Circuits and Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "DeSE",
+      "title": "Developments in eSystems Engineering",
+      "rank": "C"
+    },
+    {
+      "acronym": "DEXA",
+      "title": "International Conference on Database and Expert Systems Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "DIAGRAMS",
+      "title": "The Theory and Application of Diagrams",
+      "rank": "C"
+    },
+    {
+      "acronym": "DIGRA",
+      "title": "Digital Games Research Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "DLS",
+      "title": "Dynamic Languages Symposium",
+      "rank": "C"
+    },
+    {
+      "acronym": "DLT",
+      "title": "Developments in Language Theory",
+      "rank": "C"
+    },
+    {
+      "acronym": "DM",
+      "title": "SIAM Conference on Discrete Mathematics",
+      "rank": "C"
+    },
+    {
+      "acronym": "DOLAP",
+      "title": "International Workshop on Data Warehousing and OLAP",
+      "rank": "C"
+    },
+    {
+      "acronym": "DS-RT",
+      "title": "International Symposium on Distributed Simulation and Real Time Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "DSD",
+      "title": "Euromicro Conference Series on Digital System Design",
+      "rank": "C"
+    },
+    {
+      "acronym": "DSM",
+      "title": "Workshop on Domain Specific Modelling",
+      "rank": "C"
+    },
+    {
+      "acronym": "DX",
+      "title": "International Workshop on Principles of Diagnosis",
+      "rank": "C"
+    },
+    {
+      "acronym": "EAMT",
+      "title": "Conference of the European Association for Machine Translation",
+      "rank": "C"
+    },
+    {
+      "acronym": "EANN",
+      "title": "International Conference on Engineering Applications of Neural Networks",
+      "rank": "C"
+    },
+    {
+      "acronym": "EATIS",
+      "title": "EURO AMERICAN CONFERENCE ON TELEMATICS AND INFORMATION SYSTEMS",
+      "rank": "C"
+    },
+    {
+      "acronym": "ECCB",
+      "title": "European Conference on Computational Biology",
+      "rank": "C"
+    },
+    {
+      "acronym": "ECCO",
+      "title": "European Chapter on Combinatorial Optimization",
+      "rank": "C"
+    },
+    {
+      "acronym": "ECDG",
+      "title": "European Conference on Digital Government (was European Conference on e-Government ECEG)",
+      "rank": "C"
+    },
+    {
+      "acronym": "ECMS",
+      "title": "International Conference on Modelling and Simulation",
+      "rank": "C"
+    },
+    {
+      "acronym": "ECSQARU",
+      "title": "European Conference on Symbolic and Quantitative Approaches to Reasoning with Uncertainty",
+      "rank": "C"
+    },
+    {
+      "acronym": "ED-MEDIA",
+      "title": "World Conference on Educational Multimedia, Hypermedia and Telecommunications",
+      "rank": "C"
+    },
+    {
+      "acronym": "EDUCON",
+      "title": "IEEE Global Engineering Education Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "EGPGV",
+      "title": "Eurographics Symposium on Parallel Graphics and Visualization",
+      "rank": "C"
+    },
+    {
+      "acronym": "EGVE",
+      "title": "International Conference on Artificial Reality and Telexistance & Eurographics Symposium on Virtual Environments",
+      "rank": "C"
+    },
+    {
+      "acronym": "EJC",
+      "title": "European-Japanese Conference on Information Modelling and Knowledge Bases",
+      "rank": "C"
+    },
+    {
+      "acronym": "EMMSAD",
+      "title": "Exploring Modelling Methods in Systems Analysis and Design",
+      "rank": "C"
+    },
+    {
+      "acronym": "EMO",
+      "title": "International Conference on Evolutionary Multi-Criterion Optimization",
+      "rank": "C"
+    },
+    {
+      "acronym": "ENTER",
+      "title": "International Conference on Information and Communication Technologies in Tourism",
+      "rank": "C"
+    },
+    {
+      "acronym": "EOMAS",
+      "title": "International Workshop on Enterprise and Organizational Modelling and Simulation",
+      "rank": "C"
+    },
+    {
+      "acronym": "ETFA",
+      "title": "IEEE International Conference on Emerging Technologies and Factory Automation",
+      "rank": "C"
+    },
+    {
+      "acronym": "ETHICOMP",
+      "title": "ETHICOMP Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "EUC",
+      "title": "IEEE/IFIP International Conference on Embedded and Ubiquitous Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "EUMAS",
+      "title": "European Conference on Multi-Agent Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "EURO",
+      "title": "European Conference on Operations Research",
+      "rank": "C"
+    },
+    {
+      "acronym": "Euro XR",
+      "title": "Euro XR International Conference (was Euro VR)",
+      "rank": "C"
+    },
+    {
+      "acronym": "EuroCG",
+      "title": "European Workshop on Computational Geometry",
+      "rank": "C"
+    },
+    {
+      "acronym": "EUroComb",
+      "title": "EuroConference on Combinatorics, Graph Theory and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "EuroMPI",
+      "title": "European MPI Users' Group Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "EuroVA",
+      "title": "Visual Analytics",
+      "rank": "C"
+    },
+    {
+      "acronym": "EUSFLAT",
+      "title": "Conference of the European Society for Fuzzy Logic and Technologies",
+      "rank": "C"
+    },
+    {
+      "acronym": "EvoMUSART",
+      "title": "International Conference on Artificial Intelligence in Music, Sound, Art and Design",
+      "rank": "C"
+    },
+    {
+      "acronym": "FDG",
+      "title": "International Conference on the Foundations of Digital Games",
+      "rank": "C"
+    },
+    {
+      "acronym": "FDL",
+      "title": "Forum on Specification and Design Languages",
+      "rank": "C"
+    },
+    {
+      "acronym": "FDTC",
+      "title": "Workshop on Fault Diagnosis and Tolerance in Cryptography",
+      "rank": "C"
+    },
+    {
+      "acronym": "FedCSIS",
+      "title": "CONFERENCE ON COMPUTER SCIENCE AND INTELLIGENCE SYSTEMS",
+      "rank": "C"
+    },
+    {
+      "acronym": "FIE",
+      "title": "Frontiers in Education",
+      "rank": "C"
+    },
+    {
+      "acronym": "FLINS",
+      "title": "International FLINS Conference on Robotics and Artificial Intelligence (was International Fuzzy Logic and Intelligent technologies in Nuclear Science Conference)",
+      "rank": "C"
+    },
+    {
+      "acronym": "FMICS",
+      "title": "Int. Workshop on Formal Methods for Industrial Critical Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "FMIS",
+      "title": "International Workshop on Formal Methods for interactive Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "FOIS",
+      "title": "International Conference on Formal Ontology in Information Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "FORTE",
+      "title": "IFIP Joint International Conference on Formal Description Techniques and Protocol Specification, Testing, And Verification",
+      "rank": "C"
+    },
+    {
+      "acronym": "FQAS",
+      "title": "Flexible Query-Answering Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "FTfJP",
+      "title": "Workshop on Formal Techniques for Java-like Programs",
+      "rank": "C"
+    },
+    {
+      "acronym": "FUSION",
+      "title": "International Conference on Information Fusion",
+      "rank": "C"
+    },
+    {
+      "acronym": "GMP",
+      "title": "Geometry Modeling and Processing",
+      "rank": "C"
+    },
+    {
+      "acronym": "GPC",
+      "title": "International Conference on Green, Pervasive and Cloud Computing (was Grid and Pervasive Computing)",
+      "rank": "C"
+    },
+    {
+      "acronym": "Graph-hoc",
+      "title": "Workshop on Applications of Graph Theory in Wireless Ad hoc Networks and Sensor Networks",
+      "rank": "C"
+    },
+    {
+      "acronym": "GWC",
+      "title": "International Wordnet Conference (Global Wordnet Conference)",
+      "rank": "C"
+    },
+    {
+      "acronym": "HASKELL",
+      "title": "Haskell Workshop",
+      "rank": "C"
+    },
+    {
+      "acronym": "HCW",
+      "title": "Heterogeneity in Computing Workshop",
+      "rank": "C"
+    },
+    {
+      "acronym": "HealthCom",
+      "title": "IEEE international conference on ehealth networking applications and services (was International Workshop on Enterprise Networking and Computing in Health Care Industry; changed 2006)",
+      "rank": "C"
+    },
+    {
+      "acronym": "HIPS",
+      "title": "International Workshop on High-Level Parallel Programming Models and Supportive Environments",
+      "rank": "C"
+    },
+    {
+      "acronym": "HIS",
+      "title": "International Conference on Hybrid Intelligent Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "HLPP",
+      "title": "International workshop on High-Level Parallel Programming and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "HOTCHIPS (HCS)",
+      "title": "Symposium on High Performance Chips",
+      "rank": "C"
+    },
+    {
+      "acronym": "HPC Asia",
+      "title": "International Conference and Exhibition on High Performance Computing in the Asia-Pacific Region",
+      "rank": "C"
+    },
+    {
+      "acronym": "HPCC",
+      "title": "IEEE International Conference on High Performance Computing and Communications",
+      "rank": "C"
+    },
+    {
+      "acronym": "HPSR",
+      "title": "IEEE Workshop on High Performance Switching and Routing",
+      "rank": "C"
+    },
+    {
+      "acronym": "HSI",
+      "title": "Human System Interaction",
+      "rank": "C"
+    },
+    {
+      "acronym": "I4CS",
+      "title": "International Conference on Innovations for Community Services (was Innovative Internet Computer Systems IICS until 2014)",
+      "rank": "C"
+    },
+    {
+      "acronym": "IAAI",
+      "title": "Innovative Applications in AI",
+      "rank": "C"
+    },
+    {
+      "acronym": "IADIS AC",
+      "title": "IADIS International Conference Applied Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "IAS",
+      "title": "International Symposium on Information Assurance and Security",
+      "rank": "C"
+    },
+    {
+      "acronym": "IC3K",
+      "title": "International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICA3PP",
+      "title": "International Conference on Algorithms and Architectures for Parallel Processing",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICAIL",
+      "title": "International Conference on Artificial Intelligence and Law",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICANN",
+      "title": "International Conference on Artificial Neural Networks",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICARCV",
+      "title": "International Conference on Control, Automation, Robotics and Vision",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICBC",
+      "title": "IEEE International Conference on Blockchain and Cryptocurrency",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICCAM",
+      "title": "International Congress on Computational and Applied Mathematics",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICCBR",
+      "title": "International Conference on Case-Based Reasoning",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICCC",
+      "title": "International Conference on Computational Creativity",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICCD",
+      "title": "IEEE International Conference on Computer Design",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICCE",
+      "title": "International Conference on Computers in Education",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICCHP",
+      "title": "International Conference on Computers Helping People with Special Needs",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICCI",
+      "title": "IEEE International Conference on Cognitive Informatics",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICCSA",
+      "title": "International Conference on Communication Systems and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICDS",
+      "title": "International Conference on Digital Society",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICEC",
+      "title": "International Conference on Electronic Commerce",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICFCA",
+      "title": "International Conference Formal Concept Analysis Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICFEC",
+      "title": "IEEE International Conference on Fog and Edge Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICFEM",
+      "title": "International Conference on Formal Engineering Methods",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICGSE",
+      "title": "IEEE International Conference on Global Software Engineering",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICICS",
+      "title": "International Conference on Information and Communications Security",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICICSE",
+      "title": "International Conference on Internet Computing in Science and Engineering",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICIDS",
+      "title": "International Conference on Interactive Digital Storytelling (2008 merger of 'ICVS International Conference on Virtual Storytelling' and 'TIDSE Technology for Interactive Digital Storytelling')",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICIMP",
+      "title": "International Conference on Internet Monitoring and Protection",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICINCO",
+      "title": "International Conference on Informatics in Control, Automation and Robotics",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICIS",
+      "title": "IEEE/ACIS International Conference on Computer and Information Science",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICISP",
+      "title": "International Conference on Image and Signal Processing",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICISSP",
+      "title": "International Conference on Information Systems Security and Privacy",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICIW",
+      "title": "International Conference on Internet and Web Applications and Services",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICMLA",
+      "title": "International Conference on Machine Learning and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICMV",
+      "title": "International Conference on Machine Vision",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICOCI",
+      "title": "International Conference on Computing and Informatics",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICORES",
+      "title": "International Conference on Operations Research and Enterprise Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICOST",
+      "title": "International Conference on Smart homes and health Telematics",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICOTA",
+      "title": "International Conference on Optimization: Techniques And Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICPRAM",
+      "title": "International Conference on Pattern Recognition Applications and Methods",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICSEA",
+      "title": "International Conference on Software Engineering Advances",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICSEng",
+      "title": "International Conference on Systems Engineering",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICSoft",
+      "title": "International Conference on Software and Data Technologies",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICT4AWE",
+      "title": "International Conference on Information and Communication Technologies for Ageing Well and e-Health",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICTAC",
+      "title": "International Colloquium on Theoretical Aspects of Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICTD",
+      "title": "International Conference on Information and Communication Technologies and Development",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICTSS",
+      "title": "International Conference on Testing Software and Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICVS",
+      "title": "International Conference on Computer Vision Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "IDDM",
+      "title": "International Conference on Informatics & Data-Driven Medicine",
+      "rank": "C"
+    },
+    {
+      "acronym": "IDEAL",
+      "title": "International Conference on Intelligent Data Engineering and Automated Learning",
+      "rank": "C"
+    },
+    {
+      "acronym": "IDEAS",
+      "title": "International Database Engineering and Applications Symposium",
+      "rank": "C"
+    },
+    {
+      "acronym": "IEA/AIE",
+      "title": "International Conference on Industrial and Engineering Applications of Artificial Intelligence and Expert Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "IECON",
+      "title": "IEEE Industrial Electronics Society",
+      "rank": "C"
+    },
+    {
+      "acronym": "IEEE ADPRL",
+      "title": "IEEE International Symposium on Adaptive Dynamic Programming and Reinforcement Learning",
+      "rank": "C"
+    },
+    {
+      "acronym": "IEEE Alife",
+      "title": "IEEE International Symposium on Artificial Life",
+      "rank": "C"
+    },
+    {
+      "acronym": "IEEE CICA",
+      "title": "IEEE Symposium on Computational Intelligence in Control and Automation",
+      "rank": "C"
+    },
+    {
+      "acronym": "IEEE CICS",
+      "title": "IEEE Symposium on Computational Intelligence in Cyber Security",
+      "rank": "C"
+    },
+    {
+      "acronym": "IEEE CIFEr",
+      "title": "IEEE Symposium on Computational Intelligence for Financial Engineering",
+      "rank": "C"
+    },
+    {
+      "acronym": "IEEE CIMSIVP",
+      "title": "IEEE Symposium on Computational intelligence for Multimedia Signal and Vision Processing",
+      "rank": "C"
+    },
+    {
+      "acronym": "IEEE CISDA",
+      "title": "IEEE Symposium on Computational Intelligence for Security and Defence Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "IEEE IS",
+      "title": "IEEE International Conference on Intelligent Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "IEEE SIS",
+      "title": "IEEE Swarm Intelligence Symposium",
+      "rank": "C"
+    },
+    {
+      "acronym": "iEMSs",
+      "title": "Intenational Environmental Modelling and Software Society",
+      "rank": "C"
+    },
+    {
+      "acronym": "IES",
+      "title": "Asia Pacific Symposium on Intelligent and Evolutionary Systems (was Australia-Japan Joint Workshop on  Intelligent and Evolutionary Systems)",
+      "rank": "C"
+    },
+    {
+      "acronym": "IFSA",
+      "title": "IFSA World Congress",
+      "rank": "C"
+    },
+    {
+      "acronym": "IGARSS",
+      "title": "IEEE International Geoscience and Remote Sensing Symposium",
+      "rank": "C"
+    },
+    {
+      "acronym": "IH&MMSec",
+      "title": "Information Hiding and Multimedia Security Workshop",
+      "rank": "C"
+    },
+    {
+      "acronym": "IIWAS",
+      "title": "Information Integration and Web-based Applications and Services",
+      "rank": "C"
+    },
+    {
+      "acronym": "IJCCI",
+      "title": "International Joint Conference on Computational Intelligence",
+      "rank": "C"
+    },
+    {
+      "acronym": "IJCRS (was RSCTC)",
+      "title": "International Joint Conference on Rough Sets (2014 International Conference on Rough Sets and Current Trends in Computing joined with 3 others)",
+      "rank": "C"
+    },
+    {
+      "acronym": "iLRN",
+      "title": "International Conference of the Immersive Learning Research Network",
+      "rank": "C"
+    },
+    {
+      "acronym": "IMACC",
+      "title": "IMA International Conference on Cryptography and Coding",
+      "rank": "C"
+    },
+    {
+      "acronym": "IMX",
+      "title": "ACM International Conference on Interactive Media Experiences",
+      "rank": "C"
+    },
+    {
+      "acronym": "INDIN",
+      "title": "IEEE International Conference on Industrial Informatics",
+      "rank": "C"
+    },
+    {
+      "acronym": "InfVis",
+      "title": "Information Visualisation Theory and Practice",
+      "rank": "C"
+    },
+    {
+      "acronym": "INISTA",
+      "title": "International Symposium on Innovations in Intelligent Systems and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "INOC",
+      "title": "International Network Optimization Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "InSITE",
+      "title": "Informing Science and Information Technology Education",
+      "rank": "C"
+    },
+    {
+      "acronym": "IOLTS",
+      "title": "On-Line Testing and Robust System Design",
+      "rank": "C"
+    },
+    {
+      "acronym": "IoTBDS",
+      "title": "International Conference on Internet of Things, Big Data and Security",
+      "rank": "C"
+    },
+    {
+      "acronym": "IPAS",
+      "title": "International Conference on Image Processing Applications and Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "IPCCC",
+      "title": "IEEE International Performance Computing and Communications Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "IPIN",
+      "title": "International Conference on Indoor Positioning and Indoor Navigation",
+      "rank": "C"
+    },
+    {
+      "acronym": "IPMU",
+      "title": "International Conference on Information Processing and Management of Uncertainty",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISADS",
+      "title": "International Symposium on Autonomous Decentralized Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISAGA",
+      "title": "Conference for the International Simulation and Gaming Association",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISARC",
+      "title": "International Symposium on Automation and Robotics in Construction",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISC",
+      "title": "Industrial Simulation Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISCAS",
+      "title": "IEEE International Symposium on Circuits and Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISCC",
+      "title": "IEEE Symposium on Computers and Communications",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISCO",
+      "title": "International Symposium on Combinatorial Optimisation",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISDA",
+      "title": "International Conference on Intelligent Systems Designs and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISGC",
+      "title": "International Symposium on Grids and Clouds (was International Symposium on Grid Computing)",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISI",
+      "title": "IEEE International Conference on Intelligence and Security Informatics",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISITA",
+      "title": "International Symposium on Information Theory and Its Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISM",
+      "title": "IEEE International Symposium on Multimedia",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISMIS",
+      "title": "International Symposium on Foundations of Intelligent Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISMM",
+      "title": "International Symposium on Memory Management",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISNCC",
+      "title": "International Symposium on Networks, Computers and Communications",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISNN",
+      "title": "International Symposium on Neural Networks",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISoLA",
+      "title": "International Symposium on Leveraging Applications of Formal Methods, Verification and Validation",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISORC",
+      "title": "IEEE International Symposium on Real-Time Distributed Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISPA",
+      "title": "IEEE International Symposium on Parallel and Distributed Processing with Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISPDC",
+      "title": "International Symposium on Parallel and Distributed Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISPEC",
+      "title": "Information Security Practice and Experience Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISPR",
+      "title": "Annual International Workshop on Presence",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISRR",
+      "title": "International Symposium on Robotics Research",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISSDQ",
+      "title": "International Symposium on Spatial Data Quality",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISTAS",
+      "title": "International Symposium on Technology and Society",
+      "rank": "C"
+    },
+    {
+      "acronym": "IV",
+      "title": "International Conference on Information Visualisation",
+      "rank": "C"
+    },
+    {
+      "acronym": "IV-App",
+      "title": "Applications of Information Visualization",
+      "rank": "C"
+    },
+    {
+      "acronym": "IVBI",
+      "title": "Information Visualization in Biomedical Informatics",
+      "rank": "C"
+    },
+    {
+      "acronym": "IWCIA",
+      "title": "International Workshop on Combinatorial Image Analysis: Theory and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "IWDW",
+      "title": "International Workshop on Digital Watermarking",
+      "rank": "C"
+    },
+    {
+      "acronym": "IWOCA",
+      "title": "International Workshop on Combinatorial Algorithm",
+      "rank": "C"
+    },
+    {
+      "acronym": "IWSM Mensura",
+      "title": "Joint Conference of the International Workshop on Software Measurement and the International Conference on Software Process and Product Measurement (IWSM and Mensura combined from 2007)",
+      "rank": "C"
+    },
+    {
+      "acronym": "JADT",
+      "title": "International Conference on the Statistical Analysis of Textual Data",
+      "rank": "C"
+    },
+    {
+      "acronym": "JSSPP",
+      "title": "Workshop on Job Scheduling Strategies for Parallel Processing",
+      "rank": "C"
+    },
+    {
+      "acronym": "JURIX",
+      "title": "International Conference on Legal Knowledge and Information Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "KEOD",
+      "title": "International Conference on Knowledge Engineering and Ontology Development",
+      "rank": "C"
+    },
+    {
+      "acronym": "KES AMSTA",
+      "title": "International KES Conference on Agents and Multiagent systems - Technologies and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "KES IDT",
+      "title": "KES International Symposium on Intelligent Decision Technologies",
+      "rank": "C"
+    },
+    {
+      "acronym": "KSEM",
+      "title": "International Conference on Knowledge Science, Engineering and Management",
+      "rank": "C"
+    },
+    {
+      "acronym": "KV",
+      "title": "Knowledge Visualization and Visual Thinking",
+      "rank": "C"
+    },
+    {
+      "acronym": "LAGOS",
+      "title": "Latin-American Algorithms, Graphs and Optimization Symposium",
+      "rank": "C"
+    },
+    {
+      "acronym": "LANMAN",
+      "title": "IEEE LAN/MAN Workshop",
+      "rank": "C"
+    },
+    {
+      "acronym": "LATA",
+      "title": "International Conference on Language and Automata Theory and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "LDK",
+      "title": "Language, Data and Knowledge",
+      "rank": "C"
+    },
+    {
+      "acronym": "LOPSTR",
+      "title": "International Symposium on Logic-based Program Synthesis and Transformation",
+      "rank": "C"
+    },
+    {
+      "acronym": "MABS",
+      "title": "International Workshop on MultiAgent Based Simulation",
+      "rank": "C"
+    },
+    {
+      "acronym": "MCU",
+      "title": "Machines, Computations and Universality (was Universal Machines and Computations)",
+      "rank": "C"
+    },
+    {
+      "acronym": "MEDES",
+      "title": "International Conference on Management of Digital EcoSystems",
+      "rank": "C"
+    },
+    {
+      "acronym": "MEDI",
+      "title": "International Conference on Model and Data Engineering",
+      "rank": "C"
+    },
+    {
+      "acronym": "MEMOCODE",
+      "title": "International Conference on Formal Methods and Models for Co-Design",
+      "rank": "C"
+    },
+    {
+      "acronym": "MIG",
+      "title": "ACM SIGGRAPH conference on Motion Interaction and Games",
+      "rank": "C"
+    },
+    {
+      "acronym": "MISE",
+      "title": "International Workshop on Modelling in Software Engineering",
+      "rank": "C"
+    },
+    {
+      "acronym": "MMSP",
+      "title": "International Workshop on Multimedia Signal Processing",
+      "rank": "C"
+    },
+    {
+      "acronym": "MM_Asia",
+      "title": "ACM International Conference on Multimedia in Asia",
+      "rank": "C"
+    },
+    {
+      "acronym": "Mobiquitous",
+      "title": "International Conference on Mobile and Ubiquitous Systems: Networks and Services",
+      "rank": "C"
+    },
+    {
+      "acronym": "MODELSWARD",
+      "title": "International Conference on Model-Driven Engineering and Software Development",
+      "rank": "C"
+    },
+    {
+      "acronym": "MOMM",
+      "title": "International Conference on Advances in Mobile Computing and Multimedia",
+      "rank": "C"
+    },
+    {
+      "acronym": "MPLR",
+      "title": "International Conference on Managed Programming Languages and Runtimes (was ManLang and previously Principles and Practice of Programming in Java: PPPJ)",
+      "rank": "C"
+    },
+    {
+      "acronym": "MT SUMMIT",
+      "title": "Machine Translation Summit",
+      "rank": "C"
+    },
+    {
+      "acronym": "MTNS",
+      "title": "International Symposium on the Mathematical Theory of Networks and Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "NeSy",
+      "title": "International Conference on Neurosymbolic Learning and Reasoning",
+      "rank": "C"
+    },
+    {
+      "acronym": "NLDB",
+      "title": "Applications of Natural Language to Data Bases",
+      "rank": "C"
+    },
+    {
+      "acronym": "NPC",
+      "title": "IFIP International Conference on Network and Parallel Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "NSPW",
+      "title": "New Security Paradigms Workshop",
+      "rank": "C"
+    },
+    {
+      "acronym": "Onward",
+      "title": "International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software",
+      "rank": "C"
+    },
+    {
+      "acronym": "OP",
+      "title": "SIAM Conference on Optimization",
+      "rank": "C"
+    },
+    {
+      "acronym": "OPENSYM",
+      "title": "International Symposium on Open Collaboration (was International Symposiums on Wikis)",
+      "rank": "C"
+    },
+    {
+      "acronym": "PACLIC",
+      "title": "Pacific Asia Conference on Language, Information and Computation",
+      "rank": "C"
+    },
+    {
+      "acronym": "PADL",
+      "title": "Practical Aspects of Declarative Languages",
+      "rank": "C"
+    },
+    {
+      "acronym": "Pairing",
+      "title": "International Conference on Pairing-based Cryptography",
+      "rank": "C"
+    },
+    {
+      "acronym": "PATAT",
+      "title": "Practice and Theory of Automated Timetabling",
+      "rank": "C"
+    },
+    {
+      "acronym": "PCS",
+      "title": "International Picture Coding Symposium",
+      "rank": "C"
+    },
+    {
+      "acronym": "PDCAT",
+      "title": "International Conference on Parallel and Distributed Computing, Applications and Technologies",
+      "rank": "C"
+    },
+    {
+      "acronym": "PDP",
+      "title": "Euromicro International Conference on Parallel, Distributed and Network Based Processing",
+      "rank": "C"
+    },
+    {
+      "acronym": "PEMWN",
+      "title": "IFIP/IEEE International Conference on Performance Evaluation and Modeling in Wired and Wireless Networks",
+      "rank": "C"
+    },
+    {
+      "acronym": "PEPM",
+      "title": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation",
+      "rank": "C"
+    },
+    {
+      "acronym": "PKAW",
+      "title": "Pacific Rim Knowledge Acquisition Workshop",
+      "rank": "C"
+    },
+    {
+      "acronym": "PLOP",
+      "title": "Pattern Languages of Programs",
+      "rank": "C"
+    },
+    {
+      "acronym": "PLOS",
+      "title": "Workshop on Programming Languages and Operating Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "PPDP",
+      "title": "International Conference on Principles and Practice of Declarative Programming",
+      "rank": "C"
+    },
+    {
+      "acronym": "PQCrypto",
+      "title": "International Workshop on Post-Quantum Cryptography",
+      "rank": "C"
+    },
+    {
+      "acronym": "PRDC",
+      "title": "Pacific Rim International Symposium on Dependable Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "PRO-VE",
+      "title": "IFIP Working Conferences on Virtual Enterprises",
+      "rank": "C"
+    },
+    {
+      "acronym": "ProvSec",
+      "title": "International Conference on Provable Security",
+      "rank": "C"
+    },
+    {
+      "acronym": "PSD",
+      "title": "Privacy in Statistical Databases",
+      "rank": "C"
+    },
+    {
+      "acronym": "PSIVT",
+      "title": "Pacific-Rim Symposium on Image and Video Technology",
+      "rank": "C"
+    },
+    {
+      "acronym": "PST",
+      "title": "Annual Conference on Privacy, Security and Trust",
+      "rank": "C"
+    },
+    {
+      "acronym": "QRS",
+      "title": "Software Quality, Reliability, and Security (was International Conference on Quality Software, QSIC, that merged with SERE 2015)",
+      "rank": "C"
+    },
+    {
+      "acronym": "Qshine",
+      "title": "International Conference on Heterogeneous Networking for Quality, Reliability, Security and Robustness (was International Conference on Quality of Service in Heterogeneous Wired/Wireless Networks)",
+      "rank": "C"
+    },
+    {
+      "acronym": "RAMiCS",
+      "title": "International Conference on Relational and AlgebraicMethods in Computer Science (was International Conference on Relational Methods in Computer Science RelMiCS)",
+      "rank": "C"
+    },
+    {
+      "acronym": "RC",
+      "title": "International Conference on Reversible Computation",
+      "rank": "C"
+    },
+    {
+      "acronym": "RoboCup",
+      "title": "Robot Soccer World Cup",
+      "rank": "C"
+    },
+    {
+      "acronym": "RSP",
+      "title": "IEEE International Symposium on Rapid System Prototyping (was IEEE Symposium on Rapid Prototyping)",
+      "rank": "C"
+    },
+    {
+      "acronym": "SACMAT",
+      "title": "ACM Symposium on Access Control Models and Technologies (previously ACM Workshop on Role-Based Access Control, RBAC, changed in 2000)",
+      "rank": "C"
+    },
+    {
+      "acronym": "SAFEProcess",
+      "title": "IFAC Symposium on Fault Detection, Supervision and Safety of Technical Processes",
+      "rank": "C"
+    },
+    {
+      "acronym": "SASHIMI",
+      "title": "Simulation and Synthesis in Medical Imaging",
+      "rank": "C"
+    },
+    {
+      "acronym": "SBAC-PAD",
+      "title": "International Symposium on Computer Architecture and High Performance Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "SCAM",
+      "title": "IEEE International Working Conference on Source Code Analysis and Manipulation",
+      "rank": "C"
+    },
+    {
+      "acronym": "SCOPES",
+      "title": "International Workshop on Software and Compilers for Embedded Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "SDH",
+      "title": "International Symposium on Spatial Data Handling",
+      "rank": "C"
+    },
+    {
+      "acronym": "SECRYPT",
+      "title": "International Conference on Information Security and Cryptography",
+      "rank": "C"
+    },
+    {
+      "acronym": "SecureComm",
+      "title": "International Conference on Security and Privacy for Communication Networks",
+      "rank": "C"
+    },
+    {
+      "acronym": "SEKE",
+      "title": "International Conference on Software Engineering and Knowledge Engineering",
+      "rank": "C"
+    },
+    {
+      "acronym": "SERA",
+      "title": "ACIS Conference on Software Engineering Research, Management and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "SETA",
+      "title": "International Conference on Sequences and their Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "SEW",
+      "title": "IEEE Software Engineering Workshop",
+      "rank": "C"
+    },
+    {
+      "acronym": "SIMULTECH",
+      "title": "International Conference on Simulation and Modeling Methodologies, Technologies and Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "SIN",
+      "title": "International Conference on Security of Information and Networks",
+      "rank": "C"
+    },
+    {
+      "acronym": "SNPD",
+      "title": "International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "SoMeT",
+      "title": "International Conference on Intelligent Software Methodologies, Tools, and Techniques (was International Conference on Software Methods and Tools)",
+      "rank": "C"
+    },
+    {
+      "acronym": "SPICE",
+      "title": "Software Process Improvement and Capability Determination",
+      "rank": "C"
+    },
+    {
+      "acronym": "SPIRE",
+      "title": "International Symposium on String Processing and Information Retrieval",
+      "rank": "C"
+    },
+    {
+      "acronym": "SPM",
+      "title": "ACM Symposium on Solid and Physical Modelling",
+      "rank": "C"
+    },
+    {
+      "acronym": "SQM",
+      "title": "International Conference on Software Quality Management",
+      "rank": "C"
+    },
+    {
+      "acronym": "SSS",
+      "title": "Symposium on Stabilization, Safety, and Security of Distributed Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "SSSC",
+      "title": "IFAC Conference on System Structure and Control",
+      "rank": "C"
+    },
+    {
+      "acronym": "TAMC",
+      "title": "Conference on Theory and Applications of Models of Computation",
+      "rank": "C"
+    },
+    {
+      "acronym": "TAP",
+      "title": "International Conference on Tests and Proofs",
+      "rank": "C"
+    },
+    {
+      "acronym": "Tencon",
+      "title": "IEEE Region 10 Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "TIME",
+      "title": "International Symposium on Temporal Representation and Reasoning",
+      "rank": "C"
+    },
+    {
+      "acronym": "UBICOMM",
+      "title": "International Conference on Mobile Ubiquitous Computing, Systems, Services and Technologies",
+      "rank": "C"
+    },
+    {
+      "acronym": "UC",
+      "title": "International Conference on Unconventional Computation and Natural Computation (was International Conference on Unconventional Computation)",
+      "rank": "C"
+    },
+    {
+      "acronym": "UIC",
+      "title": "International Conference on Ubiquitous Intelligence and Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "VCIP",
+      "title": "IEEE International Conference on Visual Communications and Image Processing (was SPIE ... pre 2011)",
+      "rank": "C"
+    },
+    {
+      "acronym": "VECoS",
+      "title": "The International Conference on Verification and Evaluation of Computer and Communication Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "VEHITS",
+      "title": "International Conference on Vehicle Technology and Intelligent Transport Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "VINCI",
+      "title": "Visual Information Communication and Interaction",
+      "rank": "C"
+    },
+    {
+      "acronym": "VizSec",
+      "title": "International Workshop on Visualization for Cyber Security",
+      "rank": "C"
+    },
+    {
+      "acronym": "VLSI-SOC",
+      "title": "IEEE/IFIP International Conference on Very Large Scale Integration of System-on-Chip",
+      "rank": "C"
+    },
+    {
+      "acronym": "W2GIS",
+      "title": "International Workshop on Web and Wireless Geographical Information Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "WABI",
+      "title": "Workshop on Algorithms in Bioinformatics",
+      "rank": "C"
+    },
+    {
+      "acronym": "WAFR",
+      "title": "International Workshop on the Algorithmic Foundations of Robotics",
+      "rank": "C"
+    },
+    {
+      "acronym": "WAIFI",
+      "title": "Workshop on the Arithmetic of Finite Fields",
+      "rank": "C"
+    },
+    {
+      "acronym": "WAW",
+      "title": "Workshop on Algorithms And Models For The Web Graph",
+      "rank": "C"
+    },
+    {
+      "acronym": "WCO",
+      "title": "Workshop on Computational Optimization",
+      "rank": "C"
+    },
+    {
+      "acronym": "WEBIST",
+      "title": "International Conference on Web Information Systems and Technologies",
+      "rank": "C"
+    },
+    {
+      "acronym": "WETICE",
+      "title": "International Workshops on Enabling Technologies: Infrastructures for Collaborative Enterprises",
+      "rank": "C"
+    },
+    {
+      "acronym": "WFCS",
+      "title": "International Conference on Factory Communication Systems",
+      "rank": "C"
+    },
+    {
+      "acronym": "WINCOM",
+      "title": "International Conference on Wireless Networks and Mobile Communications",
+      "rank": "C"
+    },
+    {
+      "acronym": "WISTP",
+      "title": "Workshop in Information Security Theory and Practices",
+      "rank": "C"
+    },
+    {
+      "acronym": "WoLLIC",
+      "title": "Workshop on Logic, Language, Information and Computation",
+      "rank": "C"
+    },
+    {
+      "acronym": "WorldCIST",
+      "title": "World Conference on Information Systems and Technologies",
+      "rank": "C"
+    },
+    {
+      "acronym": "WoWMoM",
+      "title": "IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks",
+      "rank": "C"
+    },
+    {
+      "acronym": "ACCT",
+      "title": "International Workshop on Algebraic and Combinatorial Coding Theory",
+      "rank": "National"
+    },
+    {
+      "acronym": "COLM",
+      "title": "Conference on Language Modeling",
+      "rank": "N"
+    },
+    {
+      "acronym": "CSIT",
+      "title": "Computer Sciences and Information Technologies",
+      "rank": "National"
+    },
+    {
+      "acronym": "FAccT",
+      "title": "ACM Conference on Fairness Accountability and Transparency",
+      "rank": "New"
+    },
+    {
+      "acronym": "HCI",
+      "title": "British Computer Society Conference on Human-Computer Interaction",
+      "rank": "National"
+    },
+    {
+      "acronym": "IWINAC",
+      "title": "International Work-conference on the Interplay between Natural and Artificial Computation",
+      "rank": "National"
+    },
+    {
+      "acronym": "LOG",
+      "title": "Learning on Graphs Conference",
+      "rank": "New"
+    }
+  ]
+}
