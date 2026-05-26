@@ -1,3 +1,5 @@
+# Latest iCORE DB Scraping
+
 Python script that scrapes all ICORE pages and produces a clean JSON file ready to push to GitHub.Run it with:
 
 ```bash
