@@ -1,12 +1,13 @@
 {
   "_meta": {
     "source": "ICORE2026 — portal.core.edu.au",
+    "updated": "2026-12-30",
     "extra": [
       "COLM",
       "LOG",
       "FAccT"
     ],
-    "total": 802,
+    "total": 974,
     "description": "ICORE conference rankings database for CS Conference PubStats",
     "license": "Data from CORE (Computing Research and Education Association). See https://www.core.edu.au/conference-portal"
   },
@@ -973,7 +974,7 @@
     },
     {
       "acronym": "CAIN",
-      "title": "International Conference on AI Engineering â Software Engineering for AI",
+      "title": "International Conference on AI Engineering – Software Engineering for AI",
       "rank": "B"
     },
     {
@@ -3987,9 +3988,174 @@
       "rank": "C"
     },
     {
+      "acronym": "ACCMCC",
+      "title": "Australasian Conference on Combinatorial Mathematics and Combinatorial Computing",
+      "rank": "Australasian C"
+    },
+    {
       "acronym": "ACCT",
       "title": "International Workshop on Algebraic and Combinatorial Coding Theory",
       "rank": "National"
+    },
+    {
+      "acronym": "ACISP",
+      "title": "Australasian Conference on Information Security and Privacy",
+      "rank": "Australasian B"
+    },
+    {
+      "acronym": "ACRA",
+      "title": "Australasian Conference on Robotics and Automation",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "ACSSC",
+      "title": "Asilomar Conference on Signals, Systems and Computing",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "Ada-Europe",
+      "title": "International Conference on Reliable Software Technologies",
+      "rank": "Journal Published"
+    },
+    {
+      "acronym": "ADC",
+      "title": "Australasian Database Conference",
+      "rank": "Australasian B"
+    },
+    {
+      "acronym": "AdCom",
+      "title": "International Conference on Advanced Computing and Communications",
+      "rank": "National: India"
+    },
+    {
+      "acronym": "ADCS",
+      "title": "Australasian Document Computing Symposium",
+      "rank": "Australasian B"
+    },
+    {
+      "acronym": "AI",
+      "title": "Australasian Joint Conference on Artificial Intelligence",
+      "rank": "Australasian B"
+    },
+    {
+      "acronym": "AIAI",
+      "title": "Artificial Intelligence Applications and Innovations",
+      "rank": "National/Regional"
+    },
+    {
+      "acronym": "AICE",
+      "title": "Australian Institute of Computer Ethics Conference",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "AIMSA",
+      "title": "International Conference on Artificial Intelligence: Methodology, Systems, Applications",
+      "rank": "National: Bulgaria"
+    },
+    {
+      "acronym": "AISC",
+      "title": "Australasian Information Security Conference",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "AIST",
+      "title": "International Conference on Analysis of Images, Social Networks and Texts",
+      "rank": "National: Russia"
+    },
+    {
+      "acronym": "ALTA",
+      "title": "Australasian Language Technology Workshop",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "AMIA",
+      "title": "American Medical Informatics Annual Fall Symposium",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "AMTA",
+      "title": "Conference of the Association for Machine Translation in the Americas",
+      "rank": "National/Regional"
+    },
+    {
+      "acronym": "ANT",
+      "title": "International Conference on Ambient Systems, Networks and Technologies",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "APCCM",
+      "title": "Asia-Pacific Conference on Conceptual Modelling",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "ASOR",
+      "title": "National Conference of The Australian Society for Operations Research",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "ATSIP",
+      "title": "International Conference on Advanced Technologies For Signal & Image Processing",
+      "rank": "National: Tunisia"
+    },
+    {
+      "acronym": "AusDM",
+      "title": "Australian Data Mining Conference",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "AusPDC",
+      "title": "Australasian Symposium on Parallel and Distributed Computing (was AusGrid)",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "BTW",
+      "title": "Datenbanksysteme für Business, Technologie und Web",
+      "rank": "National:Germany"
+    },
+    {
+      "acronym": "CASES",
+      "title": "International Conference on Compilers, Architecture, and Synthesis for Embedded Systems",
+      "rank": "Journal published"
+    },
+    {
+      "acronym": "CATA",
+      "title": "International Conference on Computers and their Applications",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "CCEM",
+      "title": "IEEE International Conference on Cloud Computing in Emerging Markets",
+      "rank": "National:India"
+    },
+    {
+      "acronym": "CERIAS",
+      "title": "Information Security Symposium",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "CHI PLAY",
+      "title": "CHI PLAY: The Annual Symposium on Computer-Human Interaction in Play",
+      "rank": "Journal Published"
+    },
+    {
+      "acronym": "CISS",
+      "title": "Conference on Information Sciences and Systems",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "COCOON",
+      "title": "International Conference on Computing and Combinatorics",
+      "rank": "National:China"
+    },
+    {
+      "acronym": "CODES+ISSS",
+      "title": "International Conference on Hardware/Software Codesign and System Synthesis (previously ISSN, changed in 2003)",
+      "rank": "Journal Published"
+    },
+    {
+      "acronym": "CogSIMA",
+      "title": "IEEE Conference on Cognitive and Computational Aspects of Situation Management",
+      "rank": "National:USA"
     },
     {
       "acronym": "COLM",
@@ -3997,9 +4163,84 @@
       "rank": "N"
     },
     {
+      "acronym": "COMAD",
+      "title": "International Conference on Management of Data",
+      "rank": "National: India"
+    },
+    {
+      "acronym": "COMSNETS",
+      "title": "International Conference on COMmunication Systems & NETworkS",
+      "rank": "National:India"
+    },
+    {
+      "acronym": "CoRL",
+      "title": "Conference on Robot Learning",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "CSICC",
+      "title": "International CSI Computer Conference",
+      "rank": "National: Iran"
+    },
+    {
       "acronym": "CSIT",
       "title": "Computer Sciences and Information Technologies",
       "rank": "National"
+    },
+    {
+      "acronym": "CSR",
+      "title": "International Computer Science Symposium in Russia",
+      "rank": "National: Russia"
+    },
+    {
+      "acronym": "DB&IS",
+      "title": "International Baltic Conference on Databases and Information Systems",
+      "rank": "Regional - Baltic"
+    },
+    {
+      "acronym": "DCAI",
+      "title": "International Conference on Distributed Computing and Artificial Intelligence",
+      "rank": "National(Spain)"
+    },
+    {
+      "acronym": "DEPCoS",
+      "title": "International Conference on Dependability of Computer Systems",
+      "rank": "National: Poland"
+    },
+    {
+      "acronym": "DICTA",
+      "title": "Digital Image Computing Techniques and Applications",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "EDCC",
+      "title": "European Dependable Computing Conference",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "EICS",
+      "title": "Engineering Interactive Computing Systems",
+      "rank": "Journal Published"
+    },
+    {
+      "acronym": "EMSOFT",
+      "title": "International Conference on Embedded Software",
+      "rank": "Journal Published"
+    },
+    {
+      "acronym": "EPIA",
+      "title": "Portuguese Conference on Artificial Intelligence",
+      "rank": "National: Portugal"
+    },
+    {
+      "acronym": "EuroPLop",
+      "title": "European Conference on Pattern Languages of Programs",
+      "rank": "National: Germany"
+    },
+    {
+      "acronym": "EUSPN",
+      "title": "International Conference on Emerging Ubiquitous Systems and Pervasive Networks",
+      "rank": "Unranked"
     },
     {
       "acronym": "FAccT",
@@ -4007,9 +4248,284 @@
       "rank": "New"
     },
     {
+      "acronym": "FAW",
+      "title": "International Frontiers of Algorithmics Workshop",
+      "rank": "National: China"
+    },
+    {
+      "acronym": "FCCM",
+      "title": "IEEE Symposium on Field Programmable Custom Computing Machines",
+      "rank": "National/Regional"
+    },
+    {
+      "acronym": "FIT",
+      "title": "International Conference on Frontiers of Information Technology",
+      "rank": "National: Pakistan"
+    },
+    {
+      "acronym": "FlAIRS",
+      "title": "Florida Artificial Intelligence Research Society Conference",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "FLOPS",
+      "title": "International Symposium on Functional and Logic Programming",
+      "rank": "National: Japan"
+    },
+    {
+      "acronym": "FNC",
+      "title": "The International Conference on Future Networks and Communications",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "FRUCT",
+      "title": "IEEE Conference of the Open Innovations Association FRUCT",
+      "rank": "Regional"
+    },
+    {
+      "acronym": "FST&TCS",
+      "title": "Foundations of Software Technology and Theoretical Computer Science",
+      "rank": "National: India"
+    },
+    {
+      "acronym": "FUN",
+      "title": "Conference on Fun with Algorithms",
+      "rank": "National: Italy"
+    },
+    {
+      "acronym": "GRC",
+      "title": "Visualization In Science and Education",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "HAIS",
+      "title": "International Conference on Hybrid Artificial Intelligence Systems",
+      "rank": "National: Spain"
+    },
+    {
       "acronym": "HCI",
       "title": "British Computer Society Conference on Human-Computer Interaction",
       "rank": "National"
+    },
+    {
+      "acronym": "HCist",
+      "title": "HCist - International Conference on Health and Social Care Information Systems and Technologies",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "HIC",
+      "title": "Health Informatics Conference",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "HiPC",
+      "title": "International Conference on High Performance Computing",
+      "rank": "National: India"
+    },
+    {
+      "acronym": "HOTI",
+      "title": "IEEE Symposium on High-Performance Interconnects",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "HOTMOBILE",
+      "title": "Workshop on Mobile Computing Systems and Applications",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "HOTNETS",
+      "title": "ACM Workshop on Hot Topics in Networks",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "HPSC",
+      "title": "International Conference on High Performance Scientific Computing",
+      "rank": "National: Vietnam"
+    },
+    {
+      "acronym": "IBPRIA",
+      "title": "Iberian Conference on Pattern Recognition and Image Analysis",
+      "rank": "National/Regional"
+    },
+    {
+      "acronym": "IC-AI",
+      "title": "International Conference on Artificial Intelligence",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "ICAISC",
+      "title": "International Conference on Artificial Intelligence and Soft Computing",
+      "rank": "National: Poland"
+    },
+    {
+      "acronym": "ICASSP",
+      "title": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+      "rank": "Multiconference"
+    },
+    {
+      "acronym": "ICCS",
+      "title": "International Conference on Computational Science",
+      "rank": "Multiconference"
+    },
+    {
+      "acronym": "ICCVG",
+      "title": "International Conference on Computer Vision and Graphics",
+      "rank": "National: Poland"
+    },
+    {
+      "acronym": "ICDCIT",
+      "title": "International Conference on Distributed Computing and Internet Technologies",
+      "rank": "National: India"
+    },
+    {
+      "acronym": "ICDCN",
+      "title": "International Conference on Distributed Computing and Networking",
+      "rank": "National: India"
+    },
+    {
+      "acronym": "ICDSE",
+      "title": "IEEE International Conference on Data Science and Engineering",
+      "rank": "National:India"
+    },
+    {
+      "acronym": "ICIAP",
+      "title": "International Conference on Image Analysis and Processing",
+      "rank": "National: Italy"
+    },
+    {
+      "acronym": "ICIG",
+      "title": "International Conference on Image and Graphics",
+      "rank": "National: China"
+    },
+    {
+      "acronym": "ICIN",
+      "title": "Conference on Innovation in Clouds, Internet and Networks",
+      "rank": "National: France"
+    },
+    {
+      "acronym": "ICISC",
+      "title": "International Conference on Information Security and Cryptology",
+      "rank": "National: Korea"
+    },
+    {
+      "acronym": "ICISS",
+      "title": "International Conference on Information Systems Security",
+      "rank": "National: India"
+    },
+    {
+      "acronym": "ICITA",
+      "title": "International Conference on Information Technology and Applications",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "ICMLC",
+      "title": "International Conference on Machine Learning and Cybernetics",
+      "rank": "National: China"
+    },
+    {
+      "acronym": "ICNC",
+      "title": "International Conference on Natural Computation",
+      "rank": "National: China"
+    },
+    {
+      "acronym": "ICTERI",
+      "title": "ICT in Education, Research, and Industrial Applications",
+      "rank": "National: Ukraine"
+    },
+    {
+      "acronym": "ICTIR",
+      "title": "International Conference on the Theory of Information Retrieval",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "ICVR",
+      "title": "International Conference on Virtual Rehabilitation",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "IKE",
+      "title": "International Conference on Information and Knowledge Engineering",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "IMVIP",
+      "title": "International Machine Vision and Image Processing Conference",
+      "rank": "National: ireland"
+    },
+    {
+      "acronym": "IndiaHCI",
+      "title": "Indian Conference on Human-Computer Interaction",
+      "rank": "National: India"
+    },
+    {
+      "acronym": "INDOCRYPT",
+      "title": "International Conference on Cryptology in India",
+      "rank": "National: India"
+    },
+    {
+      "acronym": "INFOCOMP",
+      "title": "International Conference on Advanced Communications and Computation",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "Informatics",
+      "title": "IEEE International Scientific Conference on Informatics",
+      "rank": "National:Slovakia"
+    },
+    {
+      "acronym": "Inscrypt",
+      "title": "SKLOIS Conference on Information Security and Cryptology",
+      "rank": "National: China"
+    },
+    {
+      "acronym": "IRI",
+      "title": "IEEE International Conference on Information Reuse and Integration",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "ISAIM",
+      "title": "International Symposium on Artificial Intelligence and Mathematics",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "ISKE",
+      "title": "International Conference on Intelligent Systems and Knowledge Engineering",
+      "rank": "National: China"
+    },
+    {
+      "acronym": "ISS",
+      "title": "ACM International Conference on Interactive Surfaces and Spaces (was International Workshop on Horizontal Interactive Human-Computer Systems: Tabletop)",
+      "rank": "Journal Published"
+    },
+    {
+      "acronym": "ISUVR",
+      "title": "International Symposium on Ubiquitous Virtual Reality",
+      "rank": "National: S. Korea"
+    },
+    {
+      "acronym": "ISVC",
+      "title": "International Symposium on Visual Computing",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "ITA",
+      "title": "International Conference on Internet Technologies and Applications",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "ITNAC",
+      "title": "International Telecommunication Networks and Applications Conference (was Australian Telecommunication Networks and Applications Conference)",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "IVCNZ",
+      "title": "Image and Vision Computing Conference",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "IWANN",
+      "title": "International Work-Conference on Artificial and Natural Neural Networks",
+      "rank": "National: Spain"
     },
     {
       "acronym": "IWINAC",
@@ -4017,9 +4533,436 @@
       "rank": "National"
     },
     {
+      "acronym": "IWSEC",
+      "title": "International Workshop on Security",
+      "rank": "National: Japan"
+    },
+    {
+      "acronym": "KDViz",
+      "title": "Knowledge Domain Visualisation",
+      "rank": "National: UK"
+    },
+    {
+      "acronym": "KI",
+      "title": "German Conference on Artificial Intelligence",
+      "rank": "National/Regional"
+    },
+    {
+      "acronym": "LFCS",
+      "title": "Logical Foundations of Computer Science",
+      "rank": "National: USA"
+    },
+    {
       "acronym": "LOG",
       "title": "Learning on Graphs Conference",
       "rank": "New"
+    },
+    {
+      "acronym": "MICC",
+      "title": "Malaysia International Conference on Communications",
+      "rank": "Regional"
+    },
+    {
+      "acronym": "MIS4TEL",
+      "title": "International Conference in Methodologies and Intelligent Systems for Technology Enhanced Learning",
+      "rank": "National: Spain"
+    },
+    {
+      "acronym": "MISSI",
+      "title": "Multimedia and Network Information Systems",
+      "rank": "National: Poland"
+    },
+    {
+      "acronym": "MMAR",
+      "title": "International Conference on Methods and Models in Automation and Robotics",
+      "rank": "National:Poland"
+    },
+    {
+      "acronym": "MobiSPC",
+      "title": "International Conference on Mobile Systems and Pervasive Computing",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "MODSIM",
+      "title": "International Congress on Modelling and Simulation",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "MOPTA",
+      "title": "Modelling and Optimization: Theory and Applications",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "MSST",
+      "title": "IEEE Conference on Mass Storage Systems and Technologies",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "MuC",
+      "title": "Mensch & Computer",
+      "rank": "National: Germany"
+    },
+    {
+      "acronym": "MVA",
+      "title": "Machine Vision Applications",
+      "rank": "National: japan"
+    },
+    {
+      "acronym": "NordiCHI",
+      "title": "Nordic Conference on Human-Computer Interaction",
+      "rank": "Regional:Scandinavia"
+    },
+    {
+      "acronym": "NSDI",
+      "title": "Symposium on Networked Systems, Design and Implementation",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "NZGDC",
+      "title": "New Zealand Game Developers Conference",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "OZCHI",
+      "title": "Australian Computer Human Interaction Conference",
+      "rank": "Australasian B"
+    },
+    {
+      "acronym": "PAAMS",
+      "title": "Practical Applications of Agents and Multiagent Systems",
+      "rank": "National: Spain"
+    },
+    {
+      "acronym": "PACBB",
+      "title": "International Conference on Practical Applications of Computational Biology & Bioinformatics",
+      "rank": "National(Spain)"
+    },
+    {
+      "acronym": "PDPTA",
+      "title": "International Conference on Parallel and Distributed Processing Techniques and Applications",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "PERFORMANCE",
+      "title": "IFIP International Symposium on Computing Performance, Modelling, Measurement and Evaluation",
+      "rank": "Journal Published"
+    },
+    {
+      "acronym": "PG",
+      "title": "Pacific Conference on Computer Graphics and Applications",
+      "rank": "Journal Published"
+    },
+    {
+      "acronym": "PoEM",
+      "title": "IFIP WG8.1 Working Conference on the Practice of Enterprise Modeling",
+      "rank": "unranked: not primarily CS"
+    },
+    {
+      "acronym": "PPAM",
+      "title": "International Conference on Parallel Processing and Applied Mathematics",
+      "rank": "National: Poland"
+    },
+    {
+      "acronym": "PSB",
+      "title": "Pacific Symposium on Biocomputing",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "PSC",
+      "title": "Prague Stringology Conference",
+      "rank": "National: Czech"
+    },
+    {
+      "acronym": "QCE",
+      "title": "IEEE International Conference on Quantum Computing and Engineering",
+      "rank": "National/Regional"
+    },
+    {
+      "acronym": "QUATIC",
+      "title": "International Conference on the Quality of Information and Communications Technology",
+      "rank": "National/Regional"
+    },
+    {
+      "acronym": "RANLP",
+      "title": "International Conference on Recent Advances in Natural Language Processing",
+      "rank": "National: bulgaria"
+    },
+    {
+      "acronym": "Redundancy",
+      "title": "International Symposium 'Problems of Redundancy in Information and Control Systems'",
+      "rank": "National Russia"
+    },
+    {
+      "acronym": "RoVISP",
+      "title": "International Conference on Robotics, Vision, Signal Processing and Power Applications (was ROVPIA)",
+      "rank": "National: Malaysia"
+    },
+    {
+      "acronym": "RTNS",
+      "title": "International Conference on Real-Time and Network Systems",
+      "rank": "National: France"
+    },
+    {
+      "acronym": "SACI",
+      "title": "International Symposium on Applied Computational Intelligence and Informatics",
+      "rank": "National: Romania"
+    },
+    {
+      "acronym": "SAMI",
+      "title": "International Symposium on Applied Machine Intelligence and Informatics",
+      "rank": "National: slovakia"
+    },
+    {
+      "acronym": "SCN",
+      "title": "Conference on Security and Cryptography for Networks",
+      "rank": "National: Italy"
+    },
+    {
+      "acronym": "SEC",
+      "title": "ACM/IEEE Symposium on Edge Computing",
+      "rank": "unranked"
+    },
+    {
+      "acronym": "SEIT",
+      "title": "International Conference on Sustainable Energy Information Technology",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "Semantics",
+      "title": "Semantics - International Conference on Semantic Systems",
+      "rank": "Regional: Austria, Germany, Netherlands"
+    },
+    {
+      "acronym": "SENSYS",
+      "title": "ACM Conference on Embedded Networked Sensor Systems",
+      "rank": "unranked: merged"
+    },
+    {
+      "acronym": "SETIT",
+      "title": "International Conference: Sciences of Electronics, Technologies of information and Telecommunication",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "SETTA",
+      "title": "International Symposium on Software Engineering: Theories, Tools, and Applications",
+      "rank": "National:China"
+    },
+    {
+      "acronym": "SGAI",
+      "title": "SGAI International Conference on Artificial Intelligence",
+      "rank": "National: UK"
+    },
+    {
+      "acronym": "SIGITE",
+      "title": "ACM Information Technology Education",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "SIGUCCS",
+      "title": "ACM SIGUCCS Conference on User Services",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "SimTecT",
+      "title": "Simulation Technology and Training Conference",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "SISY",
+      "title": "International Symposium on Intelligent Systems and Informatics",
+      "rank": "National: serbia"
+    },
+    {
+      "acronym": "SOFA",
+      "title": "International Workshop on Soft Computing Applications",
+      "rank": "National: Romania"
+    },
+    {
+      "acronym": "SOFTCOM",
+      "title": "Conference on Software in Telecommunications and Computer Networks",
+      "rank": "National: Croatia"
+    },
+    {
+      "acronym": "SST",
+      "title": "Australasian Speech Science and Technology",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "SYNASC",
+      "title": "International Symposium on Symbolic and Numeric Algorithms for Scientific Computing",
+      "rank": "National: romania"
+    },
+    {
+      "acronym": "SYSTOR",
+      "title": "The ACM International System and Storage Conference",
+      "rank": "National:Israel"
+    },
+    {
+      "acronym": "Tapia",
+      "title": "Richard Tapia Celebration of Diversity in Computing Conference",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "TASE",
+      "title": "International Symposium on Theoretical Aspects of Software Engineering",
+      "rank": "National: China"
+    },
+    {
+      "acronym": "TRB",
+      "title": "International Visualization in Transportation Symposium",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "TridentCom",
+      "title": "Testbeds and Research Infrastructures for the Development of Networks and Communities",
+      "rank": "National: China"
+    },
+    {
+      "acronym": "UbiComp",
+      "title": "ACM International Joint Conference on Pervasive and Ubiquitous Computing (PERVASIVE and UbiComp combined from 2013)",
+      "rank": "journal published"
+    },
+    {
+      "acronym": "UCC",
+      "title": "Utility and Cloud Computing",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "USEC",
+      "title": "Usable Security and Privacy",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "VDA",
+      "title": "Conference on Visualization and Data Analysis",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "VISIGRAPP",
+      "title": "Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications (GRAPP and VISAPP combined from 2008)",
+      "rank": "Multiconference"
+    },
+    {
+      "acronym": "VLSID",
+      "title": "International Conference on VLSI Design",
+      "rank": "National: India"
+    },
+    {
+      "acronym": "VTS",
+      "title": "IEEE VLSI Test Symposium",
+      "rank": "National/Regional"
+    },
+    {
+      "acronym": "WCAE",
+      "title": "Workshop on Computer Architecture Education",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "WISA",
+      "title": "International Workshop on Information Security Applications",
+      "rank": "National: korea"
+    },
+    {
+      "acronym": "WMSCI",
+      "title": "World Multi-Conference on Systemics, Cybernetics and Informatics",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "WORLDCOMP",
+      "title": "World Congress in Computer Science, Computer Engineering, and Applied Computing",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "WSC",
+      "title": "Winter Simulation Conference",
+      "rank": "National/Regional"
+    },
+    {
+      "acronym": "WSCG",
+      "title": "International Conferences in Central Europe on Computer Graphics, Visualization and Computer Vision",
+      "rank": "National: Czecholslovakia"
+    }
+  ],
+  "duplicates": [
+    {
+      "acronym": "FSE",
+      "title": "International Workshop on Fast Software Encryption",
+      "rank": "B"
+    },
+    {
+      "acronym": "GI",
+      "title": "IEEE Global Internet Symposium",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICCSA",
+      "title": "International Conference on Computational Science and its Applications",
+      "rank": "C"
+    },
+    {
+      "acronym": "ICEC",
+      "title": "International Conference on Entertainment Computing",
+      "rank": "C"
+    },
+    {
+      "acronym": "ISC",
+      "title": "Information Security Conference",
+      "rank": "C"
+    },
+    {
+      "acronym": "ACE",
+      "title": "Australasian Computing Education Conference (ACE)",
+      "rank": "Australasian B"
+    },
+    {
+      "acronym": "CIS",
+      "title": "International Conference on Computational Intelligence and Security",
+      "rank": "National: China"
+    },
+    {
+      "acronym": "CISIS",
+      "title": "Computational Intelligence in Security for Information Systems",
+      "rank": "National: Spain"
+    },
+    {
+      "acronym": "IAS",
+      "title": "IEEE Industry Applications Society Annual Conference",
+      "rank": "National: USA"
+    },
+    {
+      "acronym": "ICCP",
+      "title": "IEEE International Conference on Intelligent Computer Communication and Processing",
+      "rank": "National: Romania"
+    },
+    {
+      "acronym": "IDC",
+      "title": "Intelligent Distributed Computing",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "IE",
+      "title": "Interactive Entertainment",
+      "rank": "Australasian C"
+    },
+    {
+      "acronym": "ISC",
+      "title": "ISC High Performance (was International Supercomputing Conference)",
+      "rank": "National/Regional"
+    },
+    {
+      "acronym": "ISWC",
+      "title": "IEEE International Symposium on Wearable Computers",
+      "rank": "Journal Published"
+    },
+    {
+      "acronym": "ITC",
+      "title": "International Teletraffic Congress",
+      "rank": "Unranked"
+    },
+    {
+      "acronym": "SAC",
+      "title": "ACM Symposium on Applied Computing",
+      "rank": "Multiconference"
     }
   ]
 }

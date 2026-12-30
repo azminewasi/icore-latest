@@ -2,11 +2,13 @@
 """
 build_icore_db.py
 -----------------
-Scrapes all pages of the ICORE conference ranking portal and produces
+Downloads the ICORE conference rankings from the portal and produces
 a clean JSON database for use in CS Conference PubStats.
 
 Output: icore_db.json
-Format: list of { "acronym": "AAAI", "title": "...", "rank": "A*" }
+  venues:     list of { "acronym": "AAAI", "title": "...", "rank": "A*" },
+              one entry per acronym (the best-ranked venue wins)
+  duplicates: same format, the other venues that share one of those acronyms
 
 Usage:
     pip install requests
@@ -15,14 +17,19 @@ Usage:
 Then commit icore_db.json to your GitHub repo.
 """
 
+import csv
+import io
 import json
-import time
-import sys
-import re
+from datetime import date
+
 import requests
 
-BASE_URL = (
-    "https://portal.core.edu.au/conf-ranks/?search=&by=all&source=ICORE2026&sort=atitle&page={page}&do=Export"
+SOURCE = "ICORE2026"
+
+# The CSV export always returns the full list, so there is no paging.
+EXPORT_URL = (
+    "https://portal.core.edu.au/conf-ranks/"
+    f"?search=&by=all&source={SOURCE}&sort=atitle&page=1&do=Export"
 )
 
 EXTRA_VENUES = [
@@ -31,121 +38,90 @@ EXTRA_VENUES = [
     {"acronym": "FAccT", "title": "ACM Conference on Fairness Accountability and Transparency",  "rank": "New"},
 ]
 
-VALID_RANKS = {"A*", "A", "B", "C", "New", "National"}
+RANK_ORDER = {"A*": 0, "A": 1, "B": 2, "C": 3}
 
 
-def split_csv_line(line: str) -> list[str]:
-    """Handles quoted fields that may contain commas."""
-    fields, current, in_quote = [], [], False
-    for ch in line:
-        if ch == '"':
-            in_quote = not in_quote
-        elif ch == ',' and not in_quote:
-            fields.append(''.join(current).strip())
-            current = []
-        else:
-            current.append(ch)
-    fields.append(''.join(current).strip())
-    return fields
+def sort_key(entry: dict) -> tuple[int, str]:
+    """A* first, then A, B, C, then everything else; alphabetical within each."""
+    return RANK_ORDER.get(entry["rank"], 9), entry["acronym"].upper()
 
 
 def parse_csv(text: str) -> list[dict]:
+    """CSV columns: ID, Title, Acronym, Source, Rank, ... (no header row)."""
     entries = []
-    for line in text.splitlines():
-        line = line.strip()
-        if not line:
+    for row in csv.reader(io.StringIO(text)):
+        if not row:
             continue
-        parts = split_csv_line(line)
-        if len(parts) < 5:
-            continue
-        # CSV columns: ID, Title, Acronym, Source, Rank, ...
-        title   = parts[1].strip()
-        acronym = parts[2].strip()
-        rank    = parts[4].strip()
-        if rank not in VALID_RANKS:
-            continue
-        if not title and not acronym:
-            continue
-        entries.append({"acronym": acronym, "title": title, "rank": rank})
+        if len(row) < 5 or row[3].strip() != SOURCE:
+            raise ValueError(f"Unexpected row in portal export: {row}")
+        entries.append({
+            "acronym": row[2].strip(),
+            "title": row[1].strip(),
+            "rank": row[4].strip(),
+        })
+    if not entries:
+        raise ValueError("Portal export is empty")
     return entries
 
 
-def fetch_page(session: requests.Session, page: int) -> list[dict]:
-    url = BASE_URL.format(page=page)
-    resp = session.get(url, timeout=15)
+def fetch_entries() -> list[dict]:
+    resp = requests.get(
+        EXPORT_URL,
+        headers={"User-Agent": "Mozilla/5.0 (CS-PubStats-DB-Builder/1.0; academic use)"},
+        timeout=60,
+    )
     resp.raise_for_status()
-    return parse_csv(resp.text)
+    # The portal sends UTF-8 without declaring it; requests would guess Latin-1.
+    return parse_csv(resp.content.decode("utf-8"))
 
 
-def build_db(total_pages: int = 20, delay: float = 0.5) -> list[dict]:
-    session = requests.Session()
-    session.headers.update({
-        "User-Agent": "Mozilla/5.0 (CS-PubStats-DB-Builder/1.0; academic use)"
-    })
-
-    all_entries: list[dict] = []
-    seen_acronyms: set[str] = set()
-
-    for page in range(1, total_pages + 1):
-        try:
-            entries = fetch_page(session, page)
-            added = 0
-            for e in entries:
-                key = e["acronym"].upper()
-                if key and key not in seen_acronyms:
-                    seen_acronyms.add(key)
-                    all_entries.append(e)
-                    added += 1
-            print(f"  Page {page:>2}: {added} new entries  (total so far: {len(all_entries)})")
-        except requests.RequestException as exc:
-            print(f"  Page {page:>2}: FAILED — {exc}", file=sys.stderr)
-
-        if page < total_pages:
-            time.sleep(delay)
-
-    # Append extra venues (skip if already present)
-    for extra in EXTRA_VENUES:
-        if extra["acronym"].upper() not in seen_acronyms:
-            all_entries.append(extra)
-            seen_acronyms.add(extra["acronym"].upper())
-            print(f"  Extra: {extra['acronym']} added")
+def split_duplicates(entries: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Keep the best-ranked venue per acronym; return the rest separately."""
+    venues, duplicates, seen = [], [], set()
+    for entry in sorted(entries, key=sort_key):
+        key = entry["acronym"].upper()
+        if key in seen:
+            duplicates.append(entry)
         else:
-            print(f"  Extra: {extra['acronym']} already in DB, skipping")
-
-    return all_entries
+            seen.add(key)
+            venues.append(entry)
+    return venues, duplicates
 
 
 def main():
-    print("Building ICORE database...")
-    print(f"Source: ICORE2026 via portal.core.edu.au\n")
+    print(f"Downloading {SOURCE} from portal.core.edu.au ...")
+    portal = fetch_entries()
+    venues, duplicates = split_duplicates(portal)
 
-    entries = build_db(total_pages=20, delay=0.5)
-
-    # Sort: A* first, then A, B, C; within rank alphabetically by acronym
-    rank_order = {"A*": 0, "A": 1, "B": 2, "C": 3}
-    entries.sort(key=lambda e: (rank_order.get(e["rank"], 9), e.get("acronym", "").upper()))
+    # Add extra venues, unless the portal now lists them
+    known = {v["acronym"].upper() for v in venues}
+    extras = [e for e in EXTRA_VENUES if e["acronym"].upper() not in known]
+    venues = sorted(venues + extras, key=sort_key)
 
     output = {
         "_meta": {
-            "source":      "ICORE2026 — portal.core.edu.au",
-            "extra":       [e["acronym"] for e in EXTRA_VENUES],
-            "total":       len(entries),
+            "source":      f"{SOURCE} — portal.core.edu.au",
+            "updated":     date.today().isoformat(),
+            "extra":       [e["acronym"] for e in extras],
+            "total":       len(venues),
             "description": "ICORE conference rankings database for CS Conference PubStats",
             "license":     "Data from CORE (Computing Research and Education Association). "
                            "See https://www.core.edu.au/conference-portal"
         },
-        "venues": entries
+        "venues": venues,
+        "duplicates": duplicates,
     }
 
     out_path = "icore_db.json"
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
+        f.write("\n")
 
-    print(f"\nDone. {len(entries)} venues written to {out_path}")
-    print(f"Rank breakdown:")
-    for rank in ["A*", "A", "B", "C"]:
-        count = sum(1 for e in entries if e["rank"] == rank)
-        print(f"  {rank:>2}: {count}")
+    print(f"Portal rows: {len(portal)}, extras: {len(extras)}")
+    print(f"{len(venues)} venues and {len(duplicates)} duplicates written to {out_path}")
+    for rank in RANK_ORDER:
+        print(f"  {rank:>2}: {sum(e['rank'] == rank for e in venues)}")
+    print(f"  other: {sum(e['rank'] not in RANK_ORDER for e in venues)}")
 
 
 if __name__ == "__main__":
